@@ -8,7 +8,7 @@ describing what the project is about and what happens inside.
 
 | Folder | Topic | Stack | Status |
 |---|---|---|---|
-| [`ds-module-00`](ds-module-00/) | UNIX command line tools | shell, curl, jq, sed | no solution |
+| [`ds-module-00`](ds-module-00/) | UNIX command line tools | shell, curl, jq, awk | done |
 | [`ds-module-01`](ds-module-01/) | Python: syntax and semantics | Python | done |
 | [`ds-module-02`](ds-module-02/) | Python: object-oriented programming | Python, OOP | done |
 | [`ds-module-03`](ds-module-03/) | Environments, scraping, profiling and tests | requests, BeautifulSoup, cProfile, pytest | done |
@@ -19,9 +19,6 @@ describing what the project is about and what happens inside.
 | [`ds-module-08`](ds-module-08/) | Intro to machine learning | scikit-learn, pandas | done |
 | [`ds-module-09`](ds-module-09/) | Advanced machine learning | scikit-learn | done |
 | [`ds-module-team00`](ds-module-team00/) | MovieLens analytics, team project | Python, OOP, pytest | done |
-
-[`ds-module-00`](ds-module-00/) has no solution: the folder contains only the
-description of the project.
 
 ## Layout
 
