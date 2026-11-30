@@ -1,0 +1,775 @@
+         305561 function calls (305474 primitive calls) in 1.493 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      320    1.080    0.003    1.080    0.003 {method 'read' of '_ssl._SSLSocket' objects}
+        1    0.085    0.085    0.085    0.085 {built-in method _socket.getaddrinfo}
+        1    0.041    0.041    0.041    0.041 {method 'do_handshake' of '_ssl._SSLSocket' objects}
+        1    0.038    0.038    0.038    0.038 {method 'connect' of '_socket.socket' objects}
+        1    0.029    0.029    0.198    0.198 _lxml.py:478(feed)
+     2849    0.021    0.000    0.121    0.000 _lxml.py:313(start)
+    15639    0.016    0.000    0.019    0.000 element.py:238(__setitem__)
+     2850    0.012    0.000    0.040    0.000 element.py:1626(__init__)
+     2849    0.011    0.000    0.021    0.000 __init__.py:382(_replace_cdata_list_attribute_values)
+     2849    0.011    0.000    0.079    0.000 __init__.py:987(handle_starttag)
+     8360    0.011    0.000    0.011    0.000 element.py:376(setup)
+     8790    0.009    0.000    0.038    0.000 __init__.py:826(endData)
+       40    0.008    0.000    0.008    0.000 {method 'decompress' of 'zlib.Decompress' objects}
+74478/74470    0.008    0.000    0.008    0.000 {built-in method builtins.isinstance}
+     2849    0.006    0.000    0.012    0.000 __init__.py:950(_popToTag)
+     2850    0.006    0.000    0.007    0.000 __init__.py:809(pushTag)
+     2849    0.006    0.000    0.039    0.000 _lxml.py:413(end)
+     2755    0.006    0.000    0.015    0.000 __init__.py:867(object_was_parsed)
+     1460    0.005    0.000    0.005    0.000 __init__.py:906(_linkage_fixer)
+     2849    0.005    0.000    0.005    0.000 __init__.py:786(popTag)
+     3025    0.004    0.000    0.012    0.000 filter.py:538(matches_tag)
+     2755    0.004    0.000    0.006    0.000 __init__.py:732(string_container)
+    12388    0.004    0.000    0.004    0.000 _lxml.py:192(_getNsTag)
+      174    0.003    0.000    0.024    0.000 filter.py:129(filter)
+     2258    0.003    0.000    0.003    0.000 {method 'findall' of 're.Pattern' objects}
+     6320    0.003    0.000    0.003    0.000 typing.py:306(inner)
+     2755    0.003    0.000    0.007    0.000 element.py:1291(__new__)
+     4073    0.003    0.000    0.005    0.000 _lxml.py:443(data)
+     5942    0.003    0.000    0.016    0.000 filter.py:721(match)
+     6009    0.003    0.000    0.003    0.000 element.py:2771(descendants)
+    14924    0.003    0.000    0.003    0.000 {method 'get' of 'dict' objects}
+19003/18999    0.002    0.000    0.002    0.000 {built-in method builtins.len}
+        1    0.002    0.002    0.002    0.002 models.py:909(text)
+     2849    0.002    0.000    0.015    0.000 __init__.py:1053(handle_endtag)
+     3285    0.002    0.000    0.003    0.000 filter.py:259(_base_match)
+     2796    0.002    0.000    0.002    0.000 {built-in method __new__ of type object at 0x55cc3703e9a0}
+    13179    0.002    0.000    0.002    0.000 {method 'append' of 'list' objects}
+     4194    0.002    0.000    0.002    0.000 __init__.py:1065(handle_data)
+      781    0.001    0.000    0.007    0.000 filter.py:616(_attribute_match)
+     5982    0.001    0.000    0.004    0.000 {built-in method builtins.next}
+       19    0.001    0.000    0.165    0.009 {method 'join' of 'bytes' objects}
+     3435    0.001    0.000    0.001    0.000 {method 'join' of 'str' objects}
+     9412    0.001    0.000    0.001    0.000 typing.py:1737(cast)
+     2331    0.001    0.000    0.001    0.000 {method 'search' of 're.Pattern' objects}
+     2850    0.001    0.000    0.001    0.000 __init__.py:290(can_be_empty_element)
+     1334    0.001    0.000    0.004    0.000 filter.py:627(_match_attribute_value_helper)
+     2850    0.001    0.000    0.001    0.000 __init__.py:636(set_up_substitutions)
+     2503    0.001    0.000    0.003    0.000 filter.py:292(matches_string)
+       41    0.001    0.000    0.009    0.000 response.py:122(decompress)
+     6491    0.001    0.000    0.001    0.000 {method 'items' of 'dict' objects}
+      320    0.001    0.000    1.081    0.003 ssl.py:1150(read)
+     3530    0.001    0.000    0.001    0.000 {method 'lower' of 'str' objects}
+      320    0.001    0.000    1.082    0.003 socket.py:691(readinto)
+     2849    0.001    0.000    0.001    0.000 _lxml.py:402(_prefix_for_namespace)
+      320    0.001    0.000    1.081    0.003 ssl.py:1292(recv_into)
+     2744    0.000    0.000    0.000    0.000 {method 'keys' of 'dict' objects}
+       51    0.000    0.000    0.001    0.000 filter.py:378(__init__)
+       64    0.000    0.000    0.154    0.002 {method 'read' of '_io.BufferedReader' objects}
+      892    0.000    0.000    0.001    0.000 element.py:2168(get)
+     3049    0.000    0.000    0.000    0.000 element.py:2227(__bool__)
+      782    0.000    0.000    0.001    0.000 filter.py:321(matches_tag)
+     2921    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+       41    0.000    0.000    0.164    0.004 response.py:1173(read_chunked)
+        5    0.000    0.000    0.000    0.000 request.py:2487(getproxies_environment)
+      101    0.000    0.000    0.000    0.000 filter.py:224(__init__)
+        1    0.000    0.000    1.493    1.493 financial_enhanced.py:45(main)
+      120    0.000    0.000    0.002    0.000 _lxml.py:455(comment)
+       51    0.000    0.000    0.025    0.000 element.py:1079(_find_all)
+        1    0.000    0.000    1.493    1.493 financial_enhanced.py:26(get_data)
+       40    0.000    0.000    0.154    0.004 response.py:1151(_handle_chunk)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+       51    0.000    0.000    0.024    0.000 filter.py:163(find_all)
+      322    0.000    0.000    0.000    0.000 socket.py:730(readable)
+       67    0.000    0.000    0.929    0.014 {method 'readline' of '_io.BufferedReader' objects}
+       27    0.000    0.000    0.000    0.000 parse.py:473(urlsplit)
+       22    0.000    0.000    0.000    0.000 _collections_abc.py:821(get)
+      253    0.000    0.000    0.000    0.000 filter.py:490(_make_match_rules)
+        5    0.000    0.000    0.000    0.000 url.py:227(_encode_invalid_chars)
+      320    0.000    0.000    0.000    0.000 {method '_checkReadable' of '_io._IOBase' objects}
+      320    0.000    0.000    0.000    0.000 {method '_checkClosed' of '_io._IOBase' objects}
+       42    0.000    0.000    0.009    0.000 response.py:469(_decode)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:494(_parse)
+        2    0.000    0.000    0.000    0.000 feedparser.py:471(_parse_headers)
+        1    0.000    0.000    0.003    0.003 financial_enhanced.py:13(parser)
+       41    0.000    0.000    0.000    0.000 response.py:1133(_update_chunk_length)
+      124    0.000    0.000    0.000    0.000 _collections_abc.py:840(items)
+        2    0.000    0.000    0.000    0.000 ssl.py:1255(sendall)
+    44/12    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+       61    0.000    0.000    0.154    0.003 client.py:624(_safe_read)
+       25    0.000    0.000    0.000    0.000 parse.py:380(urlparse)
+      307    0.000    0.000    0.000    0.000 {method 'decode' of 'bytes' objects}
+      644    0.000    0.000    0.000    0.000 ssl.py:1138(_checkClosed)
+        2    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+      144    0.000    0.000    0.000    0.000 _collections_abc.py:909(__iter__)
+        1    0.000    0.000    0.000    0.000 ssl.py:1360(_real_close)
+       49    0.000    0.000    0.003    0.000 element.py:2692(find)
+        7    0.000    0.000    0.001    0.000 feedparser.py:218(_parsegen)
+       51    0.000    0.000    0.025    0.000 element.py:2723(find_all)
+       13    0.000    0.000    0.000    0.000 _collections_abc.py:991(update)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:87(_compile)
+        5    0.000    0.000    0.000    0.000 {method 'readlines' of '_io._IOBase' objects}
+       56    0.000    0.000    0.000    0.000 parse.py:123(_coerce_args)
+        2    0.000    0.000    0.931    0.465 connection.py:485(getresponse)
+        2    0.000    0.000    0.000    0.000 {method 'write' of '_ssl._SSLSocket' objects}
+       51    0.000    0.000    0.000    0.000 element.py:2877(__init__)
+        2    0.000    0.000    0.001    0.000 parser.py:59(parsestr)
+      180    0.000    0.000    0.000    0.000 os.py:698(__iter__)
+       12    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+        2    0.000    0.000    0.040    0.020 client.py:206(_read_headers)
+       40    0.000    0.000    0.000    0.000 _policybase.py:301(header_source_parse)
+       16    0.000    0.000    0.000    0.000 message.py:462(get)
+       12    0.000    0.000    0.000    0.000 message.py:497(get_all)
+       58    0.000    0.000    0.000    0.000 element.py:657(_last_descendant)
+       10    0.000    0.000    0.000    0.000 client.py:1239(putheader)
+       66    0.000    0.000    0.000    0.000 {method 'match' of 're.Pattern' objects}
+      2/1    0.000    0.000    1.265    1.265 sessions.py:673(send)
+       40    0.000    0.000    0.000    0.000 _collections.py:300(add)
+        2    0.000    0.000    0.001    0.000 connection.py:369(request)
+        1    0.000    0.000    0.198    0.198 __init__.py:209(__init__)
+      183    0.000    0.000    0.000    0.000 os.py:759(decode)
+       43    0.000    0.000    0.164    0.004 models.py:816(generate)
+      3/2    0.000    0.000    0.997    0.498 sessions.py:159(resolve_redirects)
+      129    0.000    0.000    0.000    0.000 _collections_abc.py:862(__init__)
+        1    0.000    0.000    0.000    0.000 {method '_wrap_socket' of '_ssl._SSLContext' objects}
+        1    0.000    0.000    0.165    0.165 connection.py:669(connect)
+       66    0.000    0.000    0.000    0.000 structures.py:46(__setitem__)
+      101    0.000    0.000    0.000    0.000 filter.py:245(<listcomp>)
+        2    0.000    0.000    0.000    0.000 _collections.py:335(extend)
+       49    0.000    0.000    0.000    0.000 feedparser.py:78(readline)
+        2    0.000    0.000    0.930    0.465 client.py:311(begin)
+       43    0.000    0.000    0.164    0.004 response.py:1044(stream)
+        2    0.000    0.000    1.097    0.549 connectionpool.py:592(urlopen)
+       48    0.000    0.000    0.000    0.000 _collections.py:257(__getitem__)
+      180    0.000    0.000    0.000    0.000 _collections_abc.py:885(__iter__)
+        2    0.000    0.000    0.889    0.445 client.py:278(_read_status)
+        1    0.000    0.000    0.000    0.000 {function socket.close at 0x7faddf8b7d00}
+  124/122    0.000    0.000    0.000    0.000 {method 'encode' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 url.py:367(parse_url)
+        1    0.000    0.000    0.041    0.041 ssl.py:1014(_create)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:95(_default_key_normalizer)
+       12    0.000    0.000    0.000    0.000 queue.py:122(put)
+       97    0.000    0.000    0.000    0.000 {method 'startswith' of 'str' objects}
+        2    0.000    0.000    1.097    0.548 connectionpool.py:377(_make_request)
+        6    0.000    0.000    0.000    0.000 {method 'write' of '_io.StringIO' objects}
+       46    0.000    0.000    0.000    0.000 {method 'setdefault' of 'dict' objects}
+        2    0.000    0.000    1.098    0.549 adapters.py:613(send)
+       33    0.000    0.000    0.000    0.000 {built-in method _abc._abc_instancecheck}
+       23    0.000    0.000    0.000    0.000 os.py:675(__getitem__)
+       13    0.000    0.000    0.000    0.000 queue.py:154(get)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1536(find_spec)
+       52    0.000    0.000    0.000    0.000 _policybase.py:289(_sanitize_header)
+       22    0.000    0.000    0.000    0.000 enum.py:359(__call__)
+       32    0.000    0.000    0.000    0.000 structures.py:51(__getitem__)
+        3    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+        2    0.000    0.000    0.000    0.000 feedparser.py:139(__init__)
+        2    0.000    0.000    0.000    0.000 models.py:658(__init__)
+        2    0.000    0.000    0.000    0.000 socket.py:302(makefile)
+        6    0.000    0.000    0.000    0.000 cookies.py:124(extract_cookies_to_jar)
+       61    0.000    0.000    0.000    0.000 {method 'split' of 'str' objects}
+       42    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+       20    0.000    0.000    0.000    0.000 parse.py:168(hostname)
+       22    0.000    0.000    0.000    0.000 parse.py:209(_hostinfo)
+        1    0.000    0.000    0.000    0.000 inspect.py:2280(_signature_from_function)
+        3    0.000    0.000    0.001    0.000 re.py:288(_compile)
+        6    0.000    0.000    0.000    0.000 cookiejar.py:1604(make_cookies)
+        2    0.000    0.000    0.000    0.000 client.py:1083(putrequest)
+        4    0.000    0.000    0.000    0.000 cookies.py:534(<listcomp>)
+        1    0.000    0.000    0.123    0.123 connection.py:27(create_connection)
+        5    0.000    0.000    0.000    0.000 feedparser.py:101(push)
+        1    0.000    0.000    0.041    0.041 connection.py:846(_ssl_wrap_socket_and_match_hostname)
+       10    0.000    0.000    0.000    0.000 connection.py:355(putheader)
+       49    0.000    0.000    0.000    0.000 feedparser.py:128(__next__)
+        2    0.000    0.000    0.041    0.020 client.py:224(parse_headers)
+        2    0.000    0.000    0.000    0.000 {built-in method io.open_code}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:921(_find_spec)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:175(getwidth)
+       24    0.000    0.000    0.000    0.000 typing.py:986(__setattr__)
+        2    0.000    0.000    0.000    0.000 response.py:577(__init__)
+        2    0.000    0.000    0.001    0.000 utils.py:204(get_netrc_auth)
+        6    0.000    0.000    0.000    0.000 cookiejar.py:1685(extract_cookies)
+       10    0.000    0.000    0.000    0.000 structures.py:40(__init__)
+        1    0.000    0.000    0.000    0.000 inspect.py:1244(getfullargspec)
+        2    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+        6    0.000    0.000    0.000    0.000 connection.py:163(host)
+       35    0.000    0.000    0.000    0.000 sre_parse.py:234(__next)
+        1    0.000    0.000    0.085    0.085 socket.py:938(getaddrinfo)
+      163    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 posixpath.py:229(expanduser)
+       40    0.000    0.000    0.000    0.000 message.py:479(set_raw)
+       54    0.000    0.000    0.000    0.000 utils.py:52(_has_surrogates)
+        2    0.000    0.000    0.000    0.000 response.py:316(__init__)
+        6    0.000    0.000    0.000    0.000 cookiejar.py:1266(__init__)
+        8    0.000    0.000    0.000    0.000 cookies.py:35(__init__)
+        8    0.000    0.000    0.000    0.000 message.py:564(get_content_type)
+        2    0.000    0.000    0.000    0.000 cookiejar.py:1361(add_cookie_header)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:783(compile)
+        3    0.000    0.000    0.000    0.000 typing.py:1016(__init__)
+       59    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+       25    0.000    0.000    0.000    0.000 threading.py:264(__enter__)
+        3    0.000    0.000    0.000    0.000 typing.py:1138(__getitem__)
+       22    0.000    0.000    0.000    0.000 enum.py:678(__new__)
+        3    0.000    0.000    0.001    0.000 utils.py:765(should_bypass_proxies)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:560(_compile_info)
+        2    0.000    0.000    0.000    0.000 adapters.py:359(build_response)
+        1    0.000    0.000    0.000    0.000 connectionpool.py:175(__init__)
+       29    0.000    0.000    0.000    0.000 element.py:2181(get_attribute_list)
+        2    0.000    0.000    0.001    0.000 parser.py:41(parse)
+        1    0.000    0.000    0.000    0.000 {built-in method today}
+      2/1    0.000    0.000    0.000    0.000 inspect.py:2375(_signature_from_callable)
+        2    0.000    0.000    0.000    0.000 socket.py:220(__init__)
+        2    0.000    0.000    0.000    0.000 utils.py:660(requote_uri)
+        3    0.000    0.000    0.000    0.000 typing.py:146(_type_check)
+       39    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+       52    0.000    0.000    0.000    0.000 _policybase.py:319(header_fetch_parse)
+        2    0.000    0.000    0.000    0.000 _collections.py:240(__init__)
+        2    0.000    0.000    0.000    0.000 response.py:40(assert_header_parsing)
+       23    0.000    0.000    0.000    0.000 os.py:755(encode)
+       24    0.000    0.000    0.000    0.000 threading.py:359(notify)
+        2    0.000    0.000    0.000    0.000 sre_compile.py:292(_optimize_charset)
+        1    0.000    0.000    0.123    0.123 connection.py:192(_new_conn)
+        1    0.000    0.000    0.000    0.000 __init__.py:108(lookup)
+        5    0.000    0.000    0.165    0.033 models.py:890(content)
+        6    0.000    0.000    0.000    0.000 contextlib.py:102(__init__)
+        1    0.000    0.000    0.001    0.001 financial_enhanced.py:7(valid_url)
+        3    0.000    0.000    0.000    0.000 typing_extensions.py:3389(_has_generic_or_protocol_as_origin)
+       14    0.000    0.000    0.000    0.000 _collections_abc.py:828(__contains__)
+       68    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 _lxml.py:170(__init__)
+       99    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+        1    0.000    0.000    0.002    0.002 sessions.py:457(prepare_request)
+       55    0.000    0.000    0.000    0.000 element.py:2280(__eq__)
+        1    0.000    0.000    0.000    0.000 connection.py:320(close)
+        2    0.000    0.000    0.000    0.000 response.py:864(_raw_read)
+       10    0.000    0.000    0.000    0.000 cookiejar.py:1227(vals_sorted_by_key)
+       42    0.000    0.000    0.000    0.000 _collections.py:289(__iter__)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:944(parse)
+        4    0.000    0.000    0.000    0.000 inspect.py:2637(__init__)
+        7    0.000    0.000    0.000    0.000 timeout.py:109(__init__)
+       15    0.000    0.000    0.000    0.000 element.py:1881(_all_strings)
+        7    0.000    0.000    0.000    0.000 sessions.py:61(merge_setting)
+        2    0.000    0.000    0.000    0.000 feedparser.py:53(__init__)
+        2    0.000    0.000    0.000    0.000 message.py:459(<listcomp>)
+        5    0.000    0.000    0.000    0.000 url.py:301(_normalize_host)
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:128(<listcomp>)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:950(get_code)
+        4    0.000    0.000    0.000    0.000 cookies.py:521(cookiejar_from_dict)
+       33    0.000    0.000    0.000    0.000 abc.py:117(__instancecheck__)
+        6    0.000    0.000    0.000    0.000 cookiejar.py:885(__init__)
+       25    0.000    0.000    0.000    0.000 {method 'split' of 'bytes' objects}
+        2    0.000    0.000    0.000    0.000 client.py:248(__init__)
+        7    0.000    0.000    0.000    0.000 utils.py:345(to_key_val_list)
+        2    0.000    0.000    0.000    0.000 socket.py:768(close)
+        1    0.000    0.000    0.000    0.000 _lxml.py:156(parser_for)
+      143    0.000    0.000    0.000    0.000 {built-in method builtins.ord}
+        2    0.000    0.000    0.930    0.465 client.py:1331(getresponse)
+        3    0.000    0.000    0.000    0.000 threading.py:236(__init__)
+        7    0.000    0.000    0.000    0.000 {method 'read' of '_io.StringIO' objects}
+        7    0.000    0.000    0.000    0.000 {method 'settimeout' of '_socket.socket' objects}
+        3    0.000    0.000    0.000    0.000 client.py:417(close)
+        1    0.000    0.000    0.041    0.041 ssl.py:1364(do_handshake)
+        1    0.000    0.000    0.000    0.000 _lxml.py:448(doctype)
+    44/12    0.000    0.000    0.000    0.000 abc.py:121(__subclasscheck__)
+       22    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+        1    0.000    0.000    1.266    1.266 sessions.py:500(request)
+       10    0.000    0.000    0.000    0.000 {method 'fullmatch' of 're.Pattern' objects}
+        1    0.000    0.000    0.000    0.000 connectionpool.py:1170(_close_pool_connections)
+        1    0.000    0.000    0.000    0.000 ssl.py:562(set_alpn_protocols)
+        4    0.000    0.000    0.000    0.000 typing.py:993(__instancecheck__)
+       55    0.000    0.000    0.000    0.000 {method 'find' of 'str' objects}
+       24    0.000    0.000    0.000    0.000 typing.py:935(_is_dunder)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:380(cache_from_source)
+        1    0.000    0.000    0.000    0.000 response.py:916(read)
+       10    0.000    0.000    0.000    0.000 socket.py:99(_intenum_converter)
+        4    0.000    0.000    0.000    0.000 utils.py:838(select_proxy)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:330(connection_from_pool_key)
+       56    0.000    0.000    0.000    0.000 {method 'strip' of 'str' objects}
+       51    0.000    0.000    0.000    0.000 filter.py:437(includes_everything)
+        1    0.000    0.000    0.000    0.000 shlex.py:1(<module>)
+        7    0.000    0.000    0.000    0.000 structures.py:57(__iter__)
+       72    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+        3    0.000    0.000    0.000    0.000 __init__.py:1724(isEnabledFor)
+       35    0.000    0.000    0.000    0.000 structures.py:58(<genexpr>)
+        1    0.000    0.000    0.000    0.000 __init__.py:666(reset)
+       18    0.000    0.000    0.000    0.000 util.py:19(to_str)
+        2    0.000    0.000    0.000    0.000 _collections.py:141(clear)
+        2    0.000    0.000    0.000    0.000 adapters.py:90(_urllib3_request_context)
+       25    0.000    0.000    0.000    0.000 queue.py:248(_qsize)
+       24    0.000    0.000    0.000    0.000 threading.py:279(_is_owned)
+        8    0.000    0.000    0.000    0.000 message.py:29(_splitparam)
+        3    0.000    0.000    0.000    0.000 url.py:263(_remove_path_dot_segments)
+        3    0.000    0.000    0.000    0.000 typing_extensions.py:3424(_collect_type_vars)
+        7    0.000    0.000    0.001    0.000 feedparser.py:178(_call_parse)
+       25    0.000    0.000    0.000    0.000 threading.py:267(__exit__)
+        5    0.000    0.000    0.000    0.000 {method 'subn' of 're.Pattern' objects}
+        2    0.000    0.000    0.000    0.000 adapters.py:202(__init__)
+        1    0.000    0.000    0.000    0.000 models.py:351(prepare)
+        3    0.000    0.000    0.000    0.000 idna.py:145(encode)
+       30    0.000    0.000    0.000    0.000 sre_parse.py:255(get)
+        1    0.000    0.000    0.000    0.000 models.py:409(prepare_url)
+        1    0.000    0.000    0.000    0.000 client.py:838(__init__)
+        2    0.000    0.000    0.000    0.000 socket.py:679(__init__)
+       10    0.000    0.000    0.000    0.000 connection.py:404(<genexpr>)
+        2    0.000    0.000    0.000    0.000 client.py:1029(_send_output)
+        3    0.000    0.000    0.000    0.000 typing.py:1147(copy_with)
+        1    0.000    0.000    0.000    0.000 sessions.py:390(__init__)
+        4    0.000    0.000    0.000    0.000 typing.py:1154(__subclasscheck__)
+        2    0.000    0.000    0.000    0.000 adapters.py:446(get_connection_with_tls_context)
+        1    0.000    0.000    1.266    1.266 api.py:62(get)
+        7    0.000    0.000    0.000    0.000 element.py:524(get_text)
+        6    0.000    0.000    0.000    0.000 {method 'groups' of 're.Match' objects}
+        6    0.000    0.000    0.000    0.000 contextlib.py:139(__exit__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1070(get_data)
+        2    0.000    0.000    0.000    0.000 response.py:685(_init_length)
+        1    0.000    0.000    1.266    1.266 api.py:14(request)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1399(_get_spec)
+        2    0.000    0.000    0.000    0.000 request.py:191(body_to_chunks)
+        2    0.000    0.000    0.000    0.000 client.py:968(send)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:436(_parse_sub)
+        4    0.000    0.000    0.000    0.000 message.py:120(__init__)
+        1    0.000    0.000    0.000    0.000 connectionpool.py:1044(_new_conn)
+       10    0.000    0.000    0.000    0.000 cookiejar.py:1231(deepvalues)
+       44    0.000    0.000    0.000    0.000 __init__.py:579(__missing__)
+       56    0.000    0.000    0.000    0.000 parse.py:112(_noop)
+        6    0.000    0.000    0.000    0.000 contextlib.py:279(helper)
+       10    0.000    0.000    0.000    0.000 {built-in method builtins.sorted}
+        2    0.000    0.000    0.000    0.000 ssl.py:728(verify_mode)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:492(_init_module_attrs)
+        2    0.000    0.000    0.000    0.000 retry.py:202(__init__)
+       38    0.000    0.000    0.000    0.000 _collections_abc.py:409(__subclasshook__)
+        2    0.000    0.000    0.000    0.000 message.py:213(get_payload)
+        2    0.000    0.000    0.000    0.000 adapters.py:546(request_url)
+        3    0.000    0.000    0.000    0.000 typing_extensions.py:3296(_check_generic)
+        1    0.000    0.000    0.000    0.000 weakref.py:569(__init__)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:485(_get_literal_prefix)
+       20    0.000    0.000    0.000    0.000 connection.py:357(<genexpr>)
+        1    0.000    0.000    0.000    0.000 __init__.py:71(search_function)
+        8    0.000    0.000    0.000    0.000 threading.py:90(RLock)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:305(connection_from_context)
+        1    0.000    0.000    0.000    0.000 __init__.py:204(__init__)
+        2    0.000    0.000    0.165    0.082 connectionpool.py:1085(_validate_conn)
+        9    0.000    0.000    0.000    0.000 url.py:330(_idna_encode)
+        1    0.000    0.000    0.000    0.000 connection.py:566(__init__)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:199(__init__)
+        3    0.000    0.000    0.000    0.000 models.py:769(is_redirect)
+        1    0.000    0.000    0.000    0.000 response.py:256(get)
+        3    0.000    0.000    0.000    0.000 enum.py:986(__and__)
+        6    0.000    0.000    0.000    0.000 contextlib.py:130(__enter__)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:1022(_find_and_load)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:622(_code)
+       24    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 socket.py:494(_real_close)
+        5    0.000    0.000    0.000    0.000 feedparser.py:122(pushlines)
+        2    0.000    0.000    0.000    0.000 connection.py:335(putrequest)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:664(_load_unlocked)
+        2    0.000    0.000    0.000    0.000 parse.py:930(quote_from_bytes)
+        1    0.000    0.000    0.000    0.000 models.py:483(prepare_headers)
+       12    0.000    0.000    0.000    0.000 client.py:1008(_output)
+        2    0.000    0.000    0.000    0.000 connectionpool.py:256(_get_conn)
+        3    0.000    0.000    0.000    0.000 url.py:100(__new__)
+        4    0.000    0.000    0.000    0.000 response.py:641(release_conn)
+       38    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 connection.py:93(_set_socket_options)
+        6    0.000    0.000    0.000    0.000 response.py:741(_error_catcher)
+        1    0.000    0.000    0.000    0.000 typing_extensions.py:683(_proto_hook)
+        1    0.000    0.000    0.000    0.000 queue.py:34(__init__)
+        1    0.000    0.000    0.000    0.000 ssl.py:736(verify_mode)
+       24    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:244(_verbose_message)
+        1    0.000    0.000    0.000    0.000 inspect.py:2920(__init__)
+        1    0.000    0.000    0.000    0.000 utils.py:864(resolve_proxies)
+        2    0.000    0.000    0.000    0.000 ssl.py:1228(send)
+        4    0.000    0.000    0.000    0.000 timeout.py:188(clone)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:179(_get_module_lock)
+        2    0.000    0.000    0.000    0.000 response.py:1092(closed)
+        3    0.000    0.000    0.000    0.000 utils.py:774(get_proxy)
+        5    0.000    0.000    0.001    0.000 feedparser.py:173(feed)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:276(connection_from_host)
+        2    0.000    0.000    0.000    0.000 client.py:450(read)
+        1    0.000    0.000    0.000    0.000 connectionpool.py:980(__init__)
+        1    0.000    0.000    0.000    0.000 sessions.py:750(merge_environment_settings)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:721(spec_from_file_location)
+        2    0.000    0.000    0.000    0.000 cookies.py:140(get_cookie_header)
+        2    0.000    0.000    0.000    0.000 __init__.py:101(find_spec)
+        3    0.000    0.000    0.000    0.000 request.py:2524(proxy_bypass_environment)
+       11    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.RLock' objects}
+       12    0.000    0.000    0.000    0.000 queue.py:251(_put)
+        2    0.000    0.000    0.000    0.000 parse.py:535(urlunparse)
+        3    0.000    0.000    0.000    0.000 sessions.py:107(get_redirect_target)
+        2    0.000    0.000    0.000    0.000 sre_compile.py:437(<listcomp>)
+        1    0.000    0.000    0.041    0.041 ssl.py:507(wrap_socket)
+        2    0.000    0.000    0.000    0.000 client.py:429(flush)
+        2    0.000    0.000    0.000    0.000 utils.py:539(get_encoding_from_headers)
+        1    0.000    0.000    0.000    0.000 response.py:118(__init__)
+       25    0.000    0.000    0.000    0.000 {method '__enter__' of '_thread.lock' objects}
+        4    0.000    0.000    0.000    0.000 genericpath.py:16(exists)
+        8    0.000    0.000    0.000    0.000 utils.py:1045(_validate_header_part)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+       20    0.000    0.000    0.000    0.000 sre_parse.py:173(append)
+        1    0.000    0.000    0.000    0.000 poolmanager.py:229(_new_pool)
+        2    0.000    0.000    0.000    0.000 sessions.py:781(get_adapter)
+        1    0.000    0.000    0.000    0.000 client.py:954(close)
+        1    0.000    0.000    0.000    0.000 socket.py:504(detach)
+       44    0.000    0.000    0.000    0.000 {method 'popleft' of 'collections.deque' objects}
+        2    0.000    0.000    0.000    0.000 {method 'poll' of 'select.poll' objects}
+       20    0.000    0.000    0.000    0.000 sre_parse.py:165(__getitem__)
+        2    0.000    0.000    0.000    0.000 retry.py:379(_is_method_retryable)
+        1    0.000    0.000    0.000    0.000 wait.py:82(_have_working_poll)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:225(__init__)
+        2    0.000    0.000    0.000    0.000 sre_compile.py:265(_compile_charset)
+       12    0.000    0.000    0.000    0.000 queue.py:254(_get)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:100(acquire)
+        2    0.000    0.000    0.000    0.000 utils.py:514(_parse_content_type_header)
+        2    0.000    0.000    0.000    0.000 models.py:334(__init__)
+        2    0.000    0.000    0.000    0.000 parse.py:546(urlunsplit)
+        1    0.000    0.000    0.000    0.000 wait.py:57(poll_wait_for_socket)
+        2    0.000    0.000    0.000    0.000 sre_compile.py:435(_mk_bitmap)
+        2    0.000    0.000    0.000    0.000 adapters.py:536(close)
+        4    0.000    0.000    0.000    0.000 cookies.py:358(update)
+        2    0.000    0.000    0.000    0.000 feedparser.py:184(close)
+        1    0.000    0.000    0.000    0.000 weakref.py:586(__call__)
+        1    0.000    0.000    0.000    0.000 __init__.py:721(warn_if_markup_looks_like_xml)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:404(parent)
+        2    0.000    0.000    0.000    0.000 _collections_abc.py:78(_check_methods)
+       11    0.000    0.000    0.000    0.000 {built-in method builtins.min}
+        1    0.000    0.000    0.000    0.000 response.py:143(flush)
+       20    0.000    0.000    0.000    0.000 {method 'endswith' of 'str' objects}
+       10    0.000    0.000    0.000    0.000 cookiejar.py:1758(__iter__)
+       29    0.000    0.000    0.000    0.000 __init__.py:680(<genexpr>)
+        1    0.000    0.000    0.000    0.000 response.py:210(_get_decoder)
+        1    0.000    0.000    0.000    0.000 idna.py:298(getregentry)
+        2    0.000    0.000    0.000    0.000 _collections.py:93(__getitem__)
+        4    0.000    0.000    0.000    0.000 connectionpool.py:346(_get_timeout)
+        2    0.000    0.000    0.000    0.000 _lxml.py:201(prepare_markup)
+        2    0.000    0.000    0.000    0.000 parse.py:859(quote)
+        2    0.000    0.000    0.000    0.000 parse.py:419(_splitnetloc)
+        2    0.000    0.000    0.000    0.000 response.py:450(_init_decoder)
+        2    0.000    0.000    0.000    0.000 feedparser.py:70(close)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_compile_bytecode)
+        1    0.000    0.000    0.001    0.001 netrc.py:1(<module>)
+       21    0.000    0.000    0.000    0.000 timeout.py:130(_validate_timeout)
+        3    0.000    0.000    0.000    0.000 cookies.py:542(merge_cookies)
+        6    0.000    0.000    0.000    0.000 typing.py:1143(<genexpr>)
+        1    0.000    0.000    0.000    0.000 utils.py:900(default_headers)
+        3    0.000    0.000    0.000    0.000 typing.py:947(__init__)
+        3    0.000    0.000    0.000    0.000 structures.py:76(copy)
+        1    0.000    0.000    0.000    0.000 models.py:258(__init__)
+        1    0.000    0.000    0.000    0.000 __init__.py:43(normalize_encoding)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+        2    0.000    0.000    0.000    0.000 adapters.py:240(init_poolmanager)
+        1    0.000    0.000    0.000    0.000 sessions.py:794(close)
+        2    0.000    0.000    0.000    0.000 response.py:245(__init__)
+        2    0.000    0.000    0.000    0.000 retry.py:387(is_retry)
+        2    0.000    0.000    0.000    0.000 connectionpool.py:294(_put_conn)
+        3    0.000    0.000    0.000    0.000 __init__.py:1455(debug)
+        7    0.000    0.000    0.000    0.000 element.py:547(<listcomp>)
+        2    0.000    0.000    0.000    0.000 utils.py:636(unquote_unreserved)
+        2    0.000    0.000    0.000    0.000 models.py:799(iter_content)
+        6    0.000    0.000    0.000    0.000 message.py:588(get_content_maintype)
+        4    0.000    0.000    0.000    0.000 _collections_abc.py:957(pop)
+       29    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.lock' objects}
+        3    0.000    0.000    0.000    0.000 typing.py:1902(get_origin)
+        5    0.000    0.000    0.000    0.000 {function SocketIO.close at 0x7faddf8c4820}
+        1    0.000    0.000    0.000    0.000 connection.py:132(__init__)
+        2    0.000    0.000    0.000    0.000 feedparser.py:197(_new_message)
+        1    0.000    0.000    0.000    0.000 ssl_.py:484(is_ipaddress)
+        1    0.000    0.000    0.041    0.041 ssl_.py:410(ssl_wrap_socket)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:877(exec_module)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:374(_merge_pool_kwargs)
+        2    0.000    0.000    0.000    0.000 cookiejar.py:1739(clear_expired_cookies)
+        2    0.000    0.000    0.000    0.000 _collections.py:82(__init__)
+        3    0.000    0.000    0.000    0.000 types.py:176(__get__)
+        1    0.000    0.000    0.000    0.000 financial_enhanced.py:20(<listcomp>)
+        1    0.000    0.000    0.001    0.001 sessions.py:302(rebuild_proxies)
+        4    0.000    0.000    0.000    0.000 response.py:404(retries)
+        2    0.000    0.000    0.000    0.000 poolmanager.py:267(clear)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.__import__}
+        2    0.000    0.000    0.000    0.000 {method 'close' of '_io.BufferedReader' objects}
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+        3    0.000    0.000    0.000    0.000 sre_compile.py:516(_get_charset_prefix)
+        6    0.000    0.000    0.000    0.000 sre_compile.py:619(isstring)
+        2    0.000    0.000    0.000    0.000 client.py:412(_close_conn)
+        1    0.000    0.000    0.000    0.000 {method 'getsockopt' of '_socket.socket' objects}
+        2    0.000    0.000    0.000    0.000 models.py:85(path_url)
+        1    0.000    0.000    0.000    0.000 {method 'getpeername' of '_socket.socket' objects}
+        2    0.000    0.000    0.001    0.000 utils.py:826(get_environ_proxies)
+        1    0.000    0.000    0.000    0.000 shlex.py:19(shlex)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:987(_find_and_load_unlocked)
+       10    0.000    0.000    0.000    0.000 {method 'find' of 'bytearray' objects}
+        2    0.000    0.000    0.000    0.000 response.py:9(is_fp_closed)
+        1    0.000    0.000    0.000    0.000 _collections.py:100(__setitem__)
+        2    0.000    0.000    0.000    0.000 client.py:383(_check_close)
+        1    0.000    0.000    0.000    0.000 _lxml.py:121(_register_namespaces)
+       13    0.000    0.000    0.000    0.000 sre_parse.py:250(match)
+        4    0.000    0.000    0.000    0.000 hooks.py:15(default_hooks)
+        1    0.000    0.000    0.000    0.000 models.py:494(prepare_body)
+        1    0.000    0.000    0.000    0.000 models.py:382(copy)
+        2    0.000    0.000    0.000    0.000 response.py:252(put)
+        7    0.000    0.000    0.000    0.000 _internal_utils.py:25(to_native_string)
+        6    0.000    0.000    0.000    0.000 {method 'copy' of 'dict' objects}
+       23    0.000    0.000    0.000    0.000 {built-in method _sre.unicode_iscased}
+        1    0.000    0.000    0.000    0.000 utils.py:1018(get_auth_from_url)
+        2    0.000    0.000    0.000    0.000 models.py:610(prepare_cookies)
+        2    0.000    0.000    0.000    0.000 client.py:1267(endheaders)
+        2    0.000    0.000    0.000    0.000 url.py:349(_encode_target)
+        1    0.000    0.000    0.000    0.000 {method '_set_alpn_protocols' of '_ssl._SSLContext' objects}
+        3    0.000    0.000    0.000    0.000 {method 'pop' of 'collections.OrderedDict' objects}
+        2    0.000    0.000    0.000    0.000 cookiejar.py:1302(_cookie_attrs)
+        8    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+        1    0.000    0.000    0.000    0.000 connectionpool.py:81(__init__)
+        3    0.000    0.000    0.000    0.000 {built-in method _sre.compile}
+        3    0.000    0.000    0.000    0.000 sre_parse.py:76(__init__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:585(_classify_pyc)
+        5    0.000    0.000    0.000    0.000 timeout.py:126(resolve_default_timeout)
+        1    0.000    0.000    0.000    0.000 sessions.py:333(rebuild_method)
+       11    0.000    0.000    0.000    0.000 {method 'upper' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 socket.py:488(_decref_socketios)
+       14    0.000    0.000    0.000    0.000 {built-in method time.time}
+        2    0.000    0.000    0.000    0.000 timeout.py:202(start_connect)
+        1    0.000    0.000    0.000    0.000 models.py:106(_encode_params)
+        3    0.000    0.000    0.000    0.000 typing_extensions.py:3411(_is_unpacked_typevartuple)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+       22    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        1    0.000    0.000    0.041    0.041 ssl_.py:508(_ssl_wrap_socket_impl)
+        3    0.000    0.000    0.000    0.000 url.py:324(<listcomp>)
+        1    0.000    0.000    0.000    0.000 __init__.py:565(__init__)
+        1    0.000    0.000    0.000    0.000 typing_extensions.py:637(__instancecheck__)
+        1    0.000    0.000    0.198    0.198 __init__.py:650(_feed)
+        8    0.000    0.000    0.000    0.000 client.py:440(isclosed)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:125(release)
+        5    0.000    0.000    0.000    0.000 _collections_abc.py:836(keys)
+        1    0.000    0.000    0.000    0.000 {method 'register' of 'select.poll' objects}
+        3    0.000    0.000    0.000    0.000 sre_parse.py:928(fix_flags)
+       11    0.000    0.000    0.000    0.000 {method 'release' of '_thread.RLock' objects}
+        2    0.000    0.000    0.000    0.000 timeout.py:245(read_timeout)
+        5    0.000    0.000    0.000    0.000 {method 'count' of 'bytes' objects}
+        6    0.000    0.000    0.000    0.000 sre_compile.py:477(_get_iscased)
+        1    0.000    0.000    0.000    0.000 inspect.py:66(get_annotations)
+        8    0.000    0.000    0.000    0.000 cookiejar.py:44(_debug)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:564(module_from_spec)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:897(__exit__)
+        1    0.000    0.000    0.000    0.000 typing_extensions.py:611(__subclasscheck__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:510(_get_cached)
+        2    0.000    0.000    0.000    0.000 {method 'cast' of 'memoryview' objects}
+        1    0.000    0.000    0.000    0.000 cookies.py:428(copy)
+        4    0.000    0.000    0.000    0.000 sre_parse.py:287(tell)
+        8    0.000    0.000    0.000    0.000 {method 'count' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 response.py:499(_flush_decoder)
+       13    0.000    0.000    0.000    0.000 {method 'values' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 _lxml.py:110(initialize_soup)
+        5    0.000    0.000    0.000    0.000 inspect.py:2969(<genexpr>)
+        5    0.000    0.000    0.000    0.000 {method 'extend' of 'collections.deque' objects}
+        2    0.000    0.000    0.000    0.000 adapters.py:304(cert_verify)
+        2    0.000    0.000    0.000    0.000 message.py:451(items)
+        3    0.000    0.000    0.000    0.000 typing_extensions.py:165(_should_collect_from_parameters)
+        4    0.000    0.000    0.000    0.000 utils.py:1034(check_header_validity)
+        2    0.000    0.000    0.000    0.000 parser.py:17(__init__)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1356(_path_importer_cache)
+        2    0.000    0.000    0.000    0.000 response.py:807(_fp_read)
+        1    0.000    0.000    0.000    0.000 {method 'setsockopt' of '_socket.socket' objects}
+        6    0.000    0.000    0.000    0.000 cookies.py:110(__init__)
+       12    0.000    0.000    0.000    0.000 cookies.py:117(info)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:71(__init__)
+        1    0.000    0.000    0.997    0.997 sessions.py:724(<listcomp>)
+        1    0.000    0.000    0.000    0.000 codecs.py:94(__new__)
+        1    0.000    0.000    0.000    0.000 ssl_.py:186(resolve_cert_reqs)
+       10    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:893(__enter__)
+        4    0.000    0.000    0.000    0.000 {built-in method sys._getframe}
+        1    0.000    0.000    0.000    0.000 wait.py:95(wait_for_socket)
+        2    0.000    0.000    0.000    0.000 sessions.py:799(mount)
+        8    0.000    0.000    0.000    0.000 retry.py:242(<genexpr>)
+        1    0.000    0.000    0.000    0.000 socket.py:514(family)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:391(cached)
+        5    0.000    0.000    0.000    0.000 {method 'decode' of 'bytearray' objects}
+        6    0.000    0.000    0.000    0.000 utils.py:211(<genexpr>)
+        1    0.000    0.000    0.000    0.000 sre_parse.py:433(_uniq)
+        4    0.000    0.000    0.000    0.000 message.py:181(is_multipart)
+        2    0.000    0.000    0.000    0.000 feedparser.py:210(_pop_message)
+        3    0.000    0.000    0.000    0.000 typing.py:137(_type_convert)
+       18    0.000    0.000    0.000    0.000 {built-in method _sre.unicode_tolower}
+        2    0.000    0.000    0.000    0.000 adapters.py:396(build_connection_pool_key_attributes)
+        4    0.000    0.000    0.000    0.000 posixpath.py:41(_get_sep)
+        2    0.000    0.000    0.000    0.000 hooks.py:22(dispatch_hook)
+        6    0.000    0.000    0.000    0.000 typing.py:1022(<genexpr>)
+       10    0.000    0.000    0.000    0.000 {method 'seek' of '_io.StringIO' objects}
+        1    0.000    0.000    0.000    0.000 sessions.py:282(rebuild_auth)
+        2    0.000    0.000    0.000    0.000 client.py:1214(_validate_method)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1531(_get_spec)
+        1    0.000    0.000    0.000    0.000 socket.py:498(close)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:198(cb)
+        1    0.000    0.000    0.000    0.000 _lxml.py:475(default_parser)
+        4    0.000    0.000    0.000    0.000 response.py:344(<genexpr>)
+        1    0.000    0.000    0.000    0.000 parse.py:685(unquote)
+        1    0.000    0.000    0.000    0.000 connection.py:296(is_connected)
+        1    0.000    0.000    0.000    0.000 connection.py:15(is_connection_dropped)
+        1    0.000    0.000    0.000    0.000 models.py:588(prepare_auth)
+        5    0.000    0.000    0.000    0.000 timeout.py:227(connect_timeout)
+        2    0.000    0.000    0.000    0.000 sessions.py:805(<listcomp>)
+        3    0.000    0.000    0.000    0.000 sre_parse.py:112(__init__)
+        1    0.000    0.000    0.000    0.000 element.py:2231(__setitem__)
+        6    0.000    0.000    0.000    0.000 utils.py:743(set_environ)
+        6    0.000    0.000    0.000    0.000 sre_parse.py:82(groups)
+        2    0.000    0.000    0.000    0.000 message.py:303(set_payload)
+        1    0.000    0.000    0.000    0.000 ssl.py:499(_encode_hostname)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:618(_validate_timestamp_pyc)
+        3    0.000    0.000    0.000    0.000 sessions.py:84(<listcomp>)
+        2    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 hooks.py:16(<dictcomp>)
+        1    0.000    0.000    0.000    0.000 __init__.py:1710(getEffectiveLevel)
+        2    0.000    0.000    0.000    0.000 {method 'rstrip' of 'bytes' objects}
+        1    0.000    0.000    0.000    0.000 re.py:197(search)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:169(__enter__)
+        1    0.000    0.000    0.000    0.000 timeout.py:172(from_float)
+        2    0.000    0.000    0.000    0.000 request.py:136(set_file_position)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1431(find_spec)
+        1    0.000    0.000    0.000    0.000 wait.py:113(wait_for_read)
+        3    0.000    0.000    0.000    0.000 _request_methods.py:51(__init__)
+        1    0.000    0.000    0.000    0.000 models.py:393(prepare_method)
+        1    0.000    0.000    0.000    0.000 _collections_abc.py:262(__subclasshook__)
+        1    0.000    0.000    0.000    0.000 models.py:207(register_hook)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1089(path_stats)
+        1    0.000    0.000    0.000    0.000 parse.py:952(urlencode)
+      2/1    0.000    0.000    0.001    0.001 {built-in method builtins.exec}
+        4    0.000    0.000    0.000    0.000 connection.py:292(is_closed)
+       14    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        1    0.000    0.000    0.000    0.000 sre_parse.py:296(_class_escape)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:542(_check_name_wrapper)
+        1    0.000    0.000    0.000    0.000 {built-in method zlib.decompressobj}
+       15    0.000    0.000    0.000    0.000 {method 'isascii' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 client.py:1223(_validate_path)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:746(find_spec)
+       14    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        3    0.000    0.000    0.000    0.000 inspect.py:191(isclass)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        2    0.000    0.000    0.000    0.000 response.py:1124(supports_chunked_reads)
+        1    0.000    0.000    0.000    0.000 {method 'flush' of 'zlib.Decompress' objects}
+        1    0.000    0.000    0.000    0.000 models.py:1026(close)
+        1    0.000    0.000    0.000    0.000 {built-in method fromkeys}
+        2    0.000    0.000    0.000    0.000 {method 'sort' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 connectionpool.py:1145(_normalize_host)
+        2    0.000    0.000    0.000    0.000 parse.py:179(port)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:357(__init__)
+        5    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+        6    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        2    0.000    0.000    0.000    0.000 cookiejar.py:1295(_cookies_for_request)
+        2    0.000    0.000    0.000    0.000 re.py:249(compile)
+       10    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        1    0.000    0.000    0.000    0.000 connection.py:306(proxy_is_forwarding)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        1    0.000    0.000    0.000    0.000 connection.py:103(allowed_gai_family)
+        1    0.000    0.000    0.000    0.000 client.py:1231(_validate_host)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:826(find_spec)
+        2    0.000    0.000    0.000    0.000 {method 'insert' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 client.py:1210(_encode_request)
+        8    0.000    0.000    0.000    0.000 inspect.py:2687(name)
+        1    0.000    0.000    0.000    0.000 {method 'extend' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 cookies.py:440(_copy_cookie_jar)
+        4    0.000    0.000    0.000    0.000 {method '__exit__' of 'memoryview' objects}
+        1    0.000    0.000    0.000    0.000 typing_extensions.py:541(_caller)
+        1    0.000    0.000    0.000    0.000 sessions.py:454(__exit__)
+        1    0.000    0.000    0.000    0.000 socket.py:520(type)
+        1    0.000    0.000    0.000    0.000 models.py:630(prepare_hooks)
+        1    0.000    0.000    0.000    0.000 <string>:1(<lambda>)
+        1    0.000    0.000    0.000    0.000 typing_extensions.py:553(_allow_reckless_class_checks)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+        1    0.000    0.000    0.000    0.000 _lxml.py:310(close)
+      2/1    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:233(_call_with_frames_removed)
+        3    0.000    0.000    0.000    0.000 enum.py:801(value)
+        1    0.000    0.000    0.000    0.000 element.py:200(__new__)
+        2    0.000    0.000    0.000    0.000 {method 'clear' of 'collections.OrderedDict' objects}
+        4    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+        3    0.000    0.000    0.000    0.000 sre_parse.py:161(__len__)
+        1    0.000    0.000    0.000    0.000 parse.py:197(_userinfo)
+        1    0.000    0.000    0.000    0.000 response.py:712(<setcomp>)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1053(_handle_fromlist)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.locals}
+        5    0.000    0.000    0.000    0.000 {method 'truncate' of '_io.StringIO' objects}
+        2    0.000    0.000    0.000    0.000 adapters.py:140(__init__)
+        1    0.000    0.000    0.000    0.000 wait.py:74(do_poll)
+        2    0.000    0.000    0.000    0.000 parse.py:427(_checknetloc)
+        2    0.000    0.000    0.000    0.000 inspect.py:277(isfunction)
+        4    0.000    0.000    0.000    0.000 feedparser.py:125(__iter__)
+        1    0.000    0.000    0.000    0.000 io.py:60(__getattr__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+        5    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        2    0.000    0.000    0.000    0.000 structures.py:60(__len__)
+        3    0.000    0.000    0.000    0.000 {built-in method sys.audit}
+        2    0.000    0.000    0.000    0.000 {method 'write' of '_io.BytesIO' objects}
+        5    0.000    0.000    0.000    0.000 {method 'items' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 parse.py:160(username)
+        4    0.000    0.000    0.000    0.000 {method 'isidentifier' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 {method 'values' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 element.py:1512(_string_for_name_and_ids)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+        1    0.000    0.000    0.000    0.000 response.py:91(is_response_to_head)
+        1    0.000    0.000    0.000    0.000 _collections_abc.py:566(__subclasshook__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:165(__init__)
+        2    0.000    0.000    0.000    0.000 _virtualenv.py:52(find_spec)
+        7    0.000    0.000    0.000    0.000 inspect.py:2695(annotation)
+        1    0.000    0.000    0.000    0.000 __init__.py:219(_acquireLock)
+        1    0.000    0.000    0.000    0.000 _internal_utils.py:38(unicode_is_ascii)
+        5    0.000    0.000    0.000    0.000 {built-in method builtins.callable}
+        2    0.000    0.000    0.000    0.000 response.py:79(<listcomp>)
+        6    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        4    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 connection.py:313(proxy_is_tunneling)
+        4    0.000    0.000    0.000    0.000 response.py:249(__len__)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1040(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 cookies.py:87(get_new_headers)
+        1    0.000    0.000    0.000    0.000 ssl.py:1142(_check_connected)
+        2    0.000    0.000    0.000    0.000 {built-in method select.poll}
+        2    0.000    0.000    0.000    0.000 {method 'translate' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 netrc.py:22(netrc)
+        1    0.000    0.000    0.000    0.000 sessions.py:91(merge_hooks)
+        1    0.000    0.000    0.000    0.000 __init__.py:640(update)
+        1    0.000    0.000    0.000    0.000 utils.py:891(default_user_agent)
+        1    0.000    0.000    0.000    0.000 netrc.py:10(NetrcParseError)
+        1    0.000    0.000    0.000    0.000 __init__.py:228(_releaseLock)
+        5    0.000    0.000    0.000    0.000 inspect.py:2691(default)
+        4    0.000    0.000    0.000    0.000 {method 'isalnum' of 'str' objects}
+        4    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        2    0.000    0.000    0.000    0.000 {function HTTPResponse.flush at 0x7faddf1a7f40}
+        2    0.000    0.000    0.000    0.000 {built-in method time.monotonic}
+        1    0.000    0.000    0.000    0.000 __init__.py:1307(disable)
+        3    0.000    0.000    0.000    0.000 {method 'gettimeout' of '_socket.socket' objects}
+        4    0.000    0.000    0.000    0.000 inspect.py:2699(kind)
+        1    0.000    0.000    0.000    0.000 parse.py:344(geturl)
+        2    0.000    0.000    0.000    0.000 connectionpool.py:337(_validate_conn)
+        2    0.000    0.000    0.000    0.000 proxy.py:11(connection_requires_http_tunnel)
+        1    0.000    0.000    0.000    0.000 queue.py:245(_init)
+        2    0.000    0.000    0.000    0.000 __init__.py:282(reset)
+        1    0.000    0.000    0.000    0.000 {method 'update' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 {method 'get' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 cookiejar.py:1274(set_policy)
+        1    0.000    0.000    0.000    0.000 client.py:884(_get_hostport)
+        2    0.000    0.000    0.000    0.000 utils.py:581(iter_slices)
+        1    0.000    0.000    0.000    0.000 {method 'getvalue' of '_io.BytesIO' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(has_location)
+        2    0.000    0.000    0.000    0.000 inspect.py:3010(return_annotation)
+        2    0.000    0.000    0.000    0.000 {method 'update' of 'collections.OrderedDict' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method _imp.is_frozen}
+        1    0.000    0.000    0.000    0.000 connection.py:182(host)
+        4    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        2    0.000    0.000    0.000    0.000 __init__.py:311(deprecated_argument)
+        1    0.000    0.000    0.000    0.000 __init__.py:274(initialize_soup)
+        1    0.000    0.000    0.000    0.000 models.py:572(prepare_content_length)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 {method 'flush' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 {method 'copy' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 _collections_abc.py:865(__len__)
+        2    0.000    0.000    0.000    0.000 {method 'append' of 'collections.deque' objects}
+        2    0.000    0.000    0.000    0.000 adapters.py:578(add_headers)
+        1    0.000    0.000    0.000    0.000 {method 'append' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method atexit.register}
+        1    0.000    0.000    0.000    0.000 {method 'reverse' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 cookies.py:435(get_policy)
+        1    0.000    0.000    0.000    0.000 {method 'pop' of 'set' objects}
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.all}
+        1    0.000    0.000    0.000    0.000 {function socket.detach at 0x7faddf8b7d90}
+        1    0.000    0.000    0.000    0.000 {method 'fileno' of '_socket.socket' objects}
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1065(get_filename)
+        2    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:874(create_module)
+        1    0.000    0.000    0.000    0.000 {built-in method _socket.getdefaulttimeout}
+        2    0.000    0.000    0.000    0.000 __init__.py:108(<lambda>)
+        1    0.000    0.000    0.000    0.000 inspect.py:3006(parameters)
+        1    0.000    0.000    0.000    0.000 models.py:216(<genexpr>)
+        1    0.000    0.000    0.000    0.000 sessions.py:451(__enter__)
+
+

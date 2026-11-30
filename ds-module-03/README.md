@@ -1,23 +1,29 @@
-# Introduction to Python: Object-Oriented Programming Skills
+# Environments, Web Scraping, Profiling and Testing
 
-> This project aims to teach you the basics of object-oriented programming in Python.
-> The tasks are designed in a sequential manner. From creating a simple class to implementing logging and integrating with external services.
+A module about the tooling around a script rather than the script itself: how to
+keep dependencies in order, pull data from a website, find out where a parser
+wastes time, and lock its behaviour with tests.
 
-| Exercise | What it is about | Description |
-|---|---------|-------------|
-| 00 | Simple classes | Create a class Must_read that reads and displays the contents of the data.csv file.<br> Objective: first introduction to classes. |
-| 01 | Class methods | Move the file reading logic to the file_reader() method of the Research class.<br> Objective: understand the difference between a class and a method. |
-| 02 | Constructor | Add the constructor _init_() that accepts the file path. Implement the file structure validation.<br>Objective: Learn to use constructors and handle errors. |
-| 03 | Nested Classes | Add a nested class Calculations with counts() and fractions() methods.<br> Objective: Structure code using nested classes. |
-| 04 | Inheritance | Create Analytics class inherited from Calculations. Add predict_random() and predict_last() methods.<br> Objective: Master inheritance and extending functionality. |
-| 05 | Decomposition | Divide the code into three files: <ul><li>config.py: parameters and report template</li><li>analytics.py: main logic</li><li>make_report.py: entry point that generates a text report</li></ul>Objective: learn about modular project organization and configuration. |
-| 06 | Logging | Add logging of all methods to the analytics.log file. Implement sending a notification to Telegram.<br>Objective: master logging and integration with external APIs. |
+## Contents
 
-## Running
+| Path | What it does |
+|---|---|
+| `ex00/test.py` | Checks whether a virtual environment is active and prints its path |
+| `ex01/pies_bars.sh`, `data.dat` | One-line shell script drawing a bar chart from `data.dat` with `termgraph` |
+| `ex02/librarian.py` | Collects installed packages into `requirements.txt` and archives the environment into a zip |
+| `ex03/financial.py` | Scrapes an income statement page (`requests` + `BeautifulSoup`), validates the URL, extracts one field by ticker |
+| `ex04/financial_enhanced.py` | Same parser with caching and cleaner structure |
+| `ex04/profiling-*.txt` | `cProfile` output sorted by `ncalls`, `tottime`, `cumtime`, plus an HTTP-delay and a `sleep` experiment |
+| `ex05/financial_test.py` | `pytest` tests for the parser: return type, ticker handling, known values |
 
-```bash
-# For ex02–06
-python3 first_constructor.py data.csv
+## What the profiling shows
 
-# For ex05–06
-python3 make_report.py data.csv
+The reports compare sorting keys and reveal that most wall time is spent waiting
+on the network, not in Python — the reason caching was added in
+`financial_enhanced.py`.
+
+## Skills
+
+`venv` and dependency management, `requests`, `BeautifulSoup`, regex validation
+of responses, `cProfile` and `pstats`, `pytest`, separating logic so it can be
+tested.

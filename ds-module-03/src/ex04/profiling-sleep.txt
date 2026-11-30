@@ -1,0 +1,796 @@
+         352295 function calls (352195 primitive calls) in 6.693 seconds
+
+   Ordered by: internal time
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    5.006    5.006    5.006    5.006 {built-in method time.sleep}
+      322    1.060    0.003    1.060    0.003 {method 'read' of '_ssl._SSLSocket' objects}
+        1    0.227    0.227    0.227    0.227 {built-in method _socket.getaddrinfo}
+        1    0.045    0.045    0.045    0.045 {method 'do_handshake' of '_ssl._SSLSocket' objects}
+        1    0.042    0.042    0.042    0.042 {method 'connect' of '_socket.socket' objects}
+     2845    0.030    0.000    0.162    0.000 /usr/lib/python3.10/html/parser.py:300(parse_starttag)
+    23602    0.024    0.000    0.024    0.000 {method 'match' of 're.Pattern' objects}
+        2    0.020    0.010    0.260    0.130 /usr/lib/python3.10/html/parser.py:133(goahead)
+     2846    0.012    0.000    0.035    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:1626(__init__)
+     2845    0.012    0.000    0.076    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:987(handle_starttag)
+     8358    0.012    0.000    0.012    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:376(setup)
+     2845    0.010    0.000    0.016    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:382(_replace_cdata_list_attribute_values)
+     2845    0.010    0.000    0.090    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:142(handle_starttag)
+     5932    0.009    0.000    0.043    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:826(endData)
+     2677    0.008    0.000    0.052    0.000 /usr/lib/python3.10/html/parser.py:385(parse_endtag)
+       40    0.008    0.000    0.008    0.000 {method 'decompress' of 'zlib.Decompress' objects}
+    11309    0.007    0.000    0.010    0.000 /usr/lib/python3.10/_markupbase.py:44(updatepos)
+     2756    0.007    0.000    0.017    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:867(object_was_parsed)
+     2844    0.007    0.000    0.013    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:950(_popToTag)
+     2846    0.006    0.000    0.007    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:809(pushTag)
+    10783    0.006    0.000    0.006    0.000 {method 'search' of 're.Pattern' objects}
+     1460    0.006    0.000    0.006    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:906(_linkage_fixer)
+    14226    0.005    0.000    0.005    0.000 {method 'group' of 're.Match' objects}
+     2845    0.005    0.000    0.006    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:786(popTag)
+     2847    0.005    0.000    0.041    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:204(handle_endtag)
+     3021    0.004    0.000    0.012    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:538(matches_tag)
+     6317    0.004    0.000    0.004    0.000 /usr/lib/python3.10/typing.py:306(inner)
+     2756    0.004    0.000    0.007    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:732(string_container)
+      174    0.004    0.000    0.025    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:129(filter)
+     2845    0.004    0.000    0.012    0.000 /usr/lib/python3.10/html/parser.py:351(check_for_whole_start_tag)
+     2023    0.003    0.000    0.004    0.000 /usr/lib/python3.10/html/__init__.py:91(_replace_charref)
+     2756    0.003    0.000    0.009    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:1291(__new__)
+     8306    0.003    0.000    0.003    0.000 {method 'count' of 'str' objects}
+     5940    0.003    0.000    0.016    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:721(match)
+     6007    0.003    0.000    0.003    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2771(descendants)
+     2258    0.003    0.000    0.003    0.000 {method 'findall' of 're.Pattern' objects}
+    14915    0.003    0.000    0.003    0.000 {method 'get' of 'dict' objects}
+     2797    0.003    0.000    0.003    0.000 {built-in method __new__ of type object at 0x55a03137c9a0}
+20041/20033    0.003    0.000    0.003    0.000 {built-in method builtins.isinstance}
+     2844    0.002    0.000    0.036    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:1053(handle_endtag)
+     8770    0.002    0.000    0.002    0.000 {method 'startswith' of 'str' objects}
+        1    0.002    0.002    0.002    0.002 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:909(text)
+    18678    0.002    0.000    0.002    0.000 {method 'append' of 'list' objects}
+    15774    0.002    0.000    0.002    0.000 {method 'lower' of 'str' objects}
+    15168    0.002    0.000    0.002    0.000 {method 'end' of 're.Match' objects}
+      430    0.002    0.000    0.006    0.000 {method 'sub' of 're.Pattern' objects}
+     3285    0.002    0.000    0.003    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:259(_base_match)
+     6472    0.002    0.000    0.008    0.000 /usr/lib/python3.10/html/__init__.py:122(unescape)
+     2845    0.002    0.000    0.002    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:1820(is_empty_element)
+      781    0.001    0.000    0.007    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:616(_attribute_match)
+     5980    0.001    0.000    0.004    0.000 {built-in method builtins.next}
+10524/10514    0.001    0.000    0.001    0.000 {built-in method builtins.len}
+     2655    0.001    0.000    0.003    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:222(handle_data)
+     9405    0.001    0.000    0.001    0.000 /usr/lib/python3.10/typing.py:1737(cast)
+       19    0.001    0.000    0.229    0.012 {method 'join' of 'bytes' objects}
+     2776    0.001    0.000    0.002    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:1065(handle_data)
+     1334    0.001    0.000    0.004    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:627(_match_attribute_value_helper)
+     2846    0.001    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:290(can_be_empty_element)
+     5774    0.001    0.000    0.001    0.000 {method 'start' of 're.Match' objects}
+     2846    0.001    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:636(set_up_substitutions)
+     2503    0.001    0.000    0.003    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:292(matches_string)
+     2677    0.001    0.000    0.001    0.000 /usr/lib/python3.10/html/parser.py:126(clear_cdata_mode)
+     2845    0.001    0.000    0.001    0.000 /usr/lib/python3.10/_markupbase.py:36(getpos)
+     5890    0.001    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2227(__bool__)
+       41    0.001    0.000    0.008    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:122(decompress)
+     3445    0.001    0.000    0.001    0.000 {method 'join' of 'str' objects}
+     2866    0.001    0.000    0.001    0.000 {method 'endswith' of 'str' objects}
+      322    0.001    0.000    1.061    0.003 /usr/lib/python3.10/ssl.py:1292(recv_into)
+      322    0.001    0.000    1.062    0.003 /usr/lib/python3.10/socket.py:691(readinto)
+     2740    0.000    0.000    0.000    0.000 {method 'keys' of 'dict' objects}
+     2901    0.000    0.000    0.000    0.000 {method 'strip' of 'str' objects}
+     2917    0.000    0.000    0.000    0.000 {method 'pop' of 'list' objects}
+      322    0.000    0.000    1.061    0.003 /usr/lib/python3.10/ssl.py:1150(read)
+      892    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2168(get)
+       51    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:378(__init__)
+      782    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:321(matches_tag)
+     1991    0.000    0.000    0.000    0.000 {method 'rstrip' of 'str' objects}
+       63    0.000    0.000    0.218    0.003 {method 'read' of '_io.BufferedReader' objects}
+      120    0.000    0.000    0.002    0.000 /usr/lib/python3.10/_markupbase.py:165(parse_comment)
+        1    0.000    0.000    6.693    6.693 /home/fopashka/SCHOOL/PROJECT/DS/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial.py:46(main)
+     1879    0.000    0.000    0.000    0.000 {built-in method builtins.chr}
+        5    0.000    0.000    0.000    0.000 {method 'readlines' of '_io._IOBase' objects}
+      101    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:224(__init__)
+        1    0.000    0.000    1.687    1.687 /home/fopashka/SCHOOL/PROJECT/DS/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial.py:27(get_data)
+       51    0.000    0.000    0.026    0.001 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:1079(_find_all)
+       51    0.000    0.000    0.025    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:163(find_all)
+       65    0.000    0.000    0.844    0.013 {method 'readline' of '_io.BufferedReader' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:471(_parse_headers)
+      120    0.000    0.000    0.002    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:285(handle_comment)
+       41    0.000    0.000    0.228    0.006 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1173(read_chunked)
+        3    0.000    0.000    0.000    0.000 {built-in method marshal.loads}
+       27    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:473(urlsplit)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:494(_parse)
+        7    0.000    0.000    0.001    0.000 /usr/lib/python3.10/email/feedparser.py:218(_parsegen)
+       58    0.000    0.000    0.001    0.000 /usr/lib/python3.10/re.py:288(_compile)
+       15    0.000    0.000    0.000    0.000 {built-in method posix.stat}
+       22    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:821(get)
+        5    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:227(_encode_invalid_chars)
+    44/12    0.000    0.000    0.000    0.000 {built-in method _abc._abc_subclasscheck}
+      322    0.000    0.000    0.000    0.000 {method '_checkClosed' of '_io._IOBase' objects}
+      322    0.000    0.000    0.000    0.000 {method '_checkReadable' of '_io._IOBase' objects}
+      253    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:490(_make_match_rules)
+        2    0.000    0.000    0.002    0.001 /usr/lib/python3.10/email/parser.py:59(parsestr)
+       41    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1133(_update_chunk_length)
+      324    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:730(readable)
+       40    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/_policybase.py:301(header_source_parse)
+        8    0.000    0.000    0.000    0.000 {built-in method builtins.__build_class__}
+       40    0.000    0.000    0.218    0.005 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1151(_handle_chunk)
+        2    0.000    0.000    0.043    0.022 /usr/lib/python3.10/http/client.py:206(_read_headers)
+      307    0.000    0.000    0.000    0.000 {method 'decode' of 'bytes' objects}
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/request.py:2487(getproxies_environment)
+      9/5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:87(_compile)
+       56    0.000    0.000    0.002    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:127(handle_startendtag)
+       16    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:462(get)
+       42    0.000    0.000    0.009    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:469(_decode)
+       55    0.000    0.000    0.001    0.000 /usr/lib/python3.10/html/parser.py:122(set_cdata_mode)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:380(urlparse)
+      913    0.000    0.000    0.000    0.000 {method 'items' of 'dict' objects}
+        1    0.000    0.000    0.003    0.003 /home/fopashka/SCHOOL/PROJECT/DS/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial.py:14(parser)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:108(lookup)
+      648    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:1138(_checkClosed)
+       49    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:78(readline)
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:991(update)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:95(_default_key_normalizer)
+       59    0.000    0.000    0.218    0.004 /usr/lib/python3.10/http/client.py:624(_safe_read)
+      2/1    0.000    0.000    1.395    1.395 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:673(send)
+       56    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:123(_coerce_args)
+      180    0.000    0.000    0.000    0.000 /usr/lib/python3.10/os.py:698(__iter__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:1360(_real_close)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:84(__init__)
+        2    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:369(request)
+       49    0.000    0.000    0.003    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2692(find)
+      132    0.000    0.000    0.000    0.000 {method 'rindex' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 {method 'write' of '_ssl._SSLSocket' objects}
+        2    0.000    0.000    0.847    0.424 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:485(getresponse)
+       51    0.000    0.000    0.026    0.001 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2723(find_all)
+        3    0.000    0.000    0.000    0.000 {built-in method io.open_code}
+        6    0.000    0.000    0.000    0.000 {method 'write' of '_io.StringIO' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1536(find_spec)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:497(get_all)
+        2    0.000    0.000    0.846    0.423 /usr/lib/python3.10/http/client.py:311(begin)
+      183    0.000    0.000    0.000    0.000 /usr/lib/python3.10/os.py:759(decode)
+        8    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:226(handle_charref)
+       58    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:657(_last_descendant)
+       49    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:128(__next__)
+       66    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:46(__setitem__)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.print}
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1239(putheader)
+        1    0.000    0.000    0.260    0.260 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:209(__init__)
+       52    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/_policybase.py:289(_sanitize_header)
+       40    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:300(add)
+        1    0.000    0.000    0.000    0.000 {method '_wrap_socket' of '_ssl._SSLContext' objects}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:132(_path_split)
+      3/2    0.000    0.000    0.973    0.487 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:159(resolve_redirects)
+        1    0.000    0.000    0.315    0.315 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:669(connect)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:101(push)
+       61    0.000    0.000    0.000    0.000 {method 'split' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:139(__init__)
+       22    0.000    0.000    0.000    0.000 /usr/lib/python3.10/enum.py:678(__new__)
+        2    0.000    0.000    1.163    0.582 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:592(urlopen)
+        1    0.000    0.000    0.269    0.269 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/connection.py:27(create_connection)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:921(_find_spec)
+       33    0.000    0.000    0.000    0.000 {built-in method _abc._abc_instancecheck}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:335(extend)
+       43    0.000    0.000    0.228    0.005 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:816(generate)
+      101    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:245(<listcomp>)
+       62    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:234(__next)
+       22    0.000    0.000    0.000    0.000 /usr/lib/python3.10/enum.py:359(__call__)
+  124/122    0.000    0.000    0.000    0.000 {method 'encode' of 'str' objects}
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:292(_optimize_charset)
+      180    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:885(__iter__)
+        2    0.000    0.000    0.801    0.401 /usr/lib/python3.10/http/client.py:278(_read_status)
+       58    0.000    0.000    0.000    0.000 /usr/lib/python3.10/types.py:176(__get__)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:122(put)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:560(_compile_info)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:367(parse_url)
+       45    0.000    0.000    0.000    0.000 {built-in method builtins.getattr}
+        2    0.000    0.000    0.045    0.023 /usr/lib/python3.10/http/client.py:224(parse_headers)
+       48    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:257(__getitem__)
+       12    0.000    0.000    0.000    0.000 {method 'decode' of 'bytearray' objects}
+       51    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2877(__init__)
+        2    0.000    0.000    1.163    0.581 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:377(_make_request)
+       23    0.000    0.000    0.000    0.000 /usr/lib/python3.10/os.py:675(__getitem__)
+      9/5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:175(getwidth)
+        1    0.000    0.000    0.000    0.000 {function socket.close at 0x7f532d7bfd00}
+        1    0.000    0.000    0.045    0.045 /usr/lib/python3.10/ssl.py:1014(_create)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:916(read)
+        5    0.000    0.000    0.001    0.000 /usr/lib/python3.10/sre_compile.py:783(compile)
+       40    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:479(set_raw)
+        2    0.000    0.000    1.164    0.582 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:613(send)
+       10    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:40(__init__)
+        2    0.000    0.000    0.001    0.001 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:204(get_netrc_auth)
+        2    0.000    0.000    0.002    0.001 /usr/lib/python3.10/email/parser.py:41(parse)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:564(get_content_type)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1266(__init__)
+       43    0.000    0.000    0.228    0.005 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1044(stream)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:950(get_code)
+       13    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:154(get)
+       20    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:168(hostname)
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:124(extract_cookies_to_jar)
+        1    0.000    0.000    0.045    0.045 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:846(_ssl_wrap_socket_and_match_hostname)
+       22    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:209(_hostinfo)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/response.py:40(assert_header_parsing)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:220(__init__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:302(makefile)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:944(parse)
+        1    0.000    0.000    0.227    0.227 /usr/lib/python3.10/socket.py:938(getaddrinfo)
+       54    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/utils.py:52(_has_surrogates)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:390(__init__)
+       68    0.000    0.000    0.000    0.000 {method 'lstrip' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1083(putrequest)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:202(__init__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:305(connection_from_context)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1604(make_cookies)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:53(__init__)
+       10    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:355(putheader)
+       24    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:986(__setattr__)
+       62    0.000    0.000    0.000    0.000 {built-in method builtins.hasattr}
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:380(cache_from_source)
+        7    0.000    0.000    0.000    0.000 {method 'read' of '_io.StringIO' objects}
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/posixpath.py:229(expanduser)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1685(extract_cookies)
+       57    0.000    0.000    0.001    0.000 /usr/lib/python3.10/re.py:249(compile)
+       69    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:165(__getitem__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:1255(sendall)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1227(vals_sorted_by_key)
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:128(<listcomp>)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:577(__init__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:658(__init__)
+       52    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/_policybase.py:319(header_fetch_parse)
+      163    0.000    0.000    0.000    0.000 {method 'replace' of 'str' objects}
+       32    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:51(__getitem__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:175(__init__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:900(default_headers)
+       28    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:126(_path_join)
+        1    0.000    0.000    1.397    1.397 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:500(request)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:909(__iter__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/retry.py:202(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1399(_get_spec)
+       56    0.000    0.000    0.000    0.000 {method 'find' of 'str' objects}
+        1    0.000    0.000    1.397    1.397 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/api.py:14(request)
+       55    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:255(get)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:316(__init__)
+        1    0.000    0.000    0.000    0.000 {built-in method today}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1361(add_cookie_header)
+        1    0.000    0.000    0.002    0.002 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:457(prepare_request)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:765(should_bypass_proxies)
+        8    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:35(__init__)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:521(cookiejar_from_dict)
+      160    0.000    0.000    0.000    0.000 {built-in method builtins.ord}
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:61(merge_setting)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:885(__init__)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:99(_intenum_converter)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:179(_get_module_lock)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/contextlib.py:102(__init__)
+       29    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2181(get_attribute_list)
+       39    0.000    0.000    0.000    0.000 {built-in method builtins.any}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:459(<listcomp>)
+       23    0.000    0.000    0.000    0.000 /usr/lib/python3.10/os.py:755(encode)
+      3/2    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap>:1022(_find_and_load)
+       33    0.000    0.000    0.000    0.000 /usr/lib/python3.10/abc.py:117(__instancecheck__)
+        7    0.000    0.000    0.001    0.000 /usr/lib/python3.10/email/feedparser.py:178(_call_parse)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/wait.py:113(wait_for_read)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:120(__init__)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:29(_splitparam)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:359(build_response)
+       24    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:359(notify)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/__init__.py:71(search_function)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:199(__init__)
+    44/12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/abc.py:121(__subclasscheck__)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:436(_parse_sub)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/shlex.py:1(<module>)
+      3/2    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap>:664(_load_unlocked)
+        5    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:301(_normalize_host)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:492(_init_module_attrs)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:265(_compile_charset)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1016(__init__)
+        1    0.000    0.000    1.397    1.397 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/api.py:62(get)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:146(_type_check)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:409(prepare_url)
+        7    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:14(decode)
+        1    0.000    0.000    0.269    0.269 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:192(_new_conn)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:345(to_key_val_list)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:264(__enter__)
+        2    0.000    0.000    0.847    0.423 /usr/lib/python3.10/http/client.py:1331(getresponse)
+      3/2    0.000    0.000    0.002    0.001 <frozen importlib._bootstrap>:987(_find_and_load_unlocked)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:347(__init__)
+       25    0.000    0.000    0.000    0.000 <string>:1(<lambda>)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:109(__init__)
+       46    0.000    0.000    0.000    0.000 {method 'setdefault' of 'dict' objects}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1070(get_data)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/__init__.py:43(normalize_encoding)
+        5    0.000    0.000    0.229    0.046 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:890(content)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:3389(_has_generic_or_protocol_as_origin)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:721(spec_from_file_location)
+       14    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:828(__contains__)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1138(__getitem__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:768(close)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:240(__init__)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/enum.py:986(__and__)
+        3    0.000    0.000    0.000    0.000 {method '__exit__' of '_io._IOBase' objects}
+       15    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:1881(_all_strings)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:236(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:838(__init__)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:838(select_proxy)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:225(__init__)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:622(_code)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:141(clear)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:485(_get_literal_prefix)
+       72    0.000    0.000    0.000    0.000 {method 'partition' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:562(set_alpn_protocols)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/connection.py:93(_set_socket_options)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:1724(isEnabledFor)
+       41    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:173(append)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:864(_raw_read)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:351(prepare)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:248(__init__)
+        7    0.000    0.000    0.000    0.000 {method 'settimeout' of '_socket.socket' objects}
+       23    0.000    0.000    0.000    0.000 {method 'split' of 'bytes' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:90(_urllib3_request_context)
+       42    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:289(__iter__)
+       31    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:244(_verbose_message)
+        5    0.000    0.000    0.001    0.000 /usr/lib/python3.10/email/feedparser.py:173(feed)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:100(acquire)
+       35    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:58(<genexpr>)
+        5    0.000    0.000    0.000    0.000 {method 'subn' of 're.Pattern' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:330(connection_from_pool_key)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:90(RLock)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:679(__init__)
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.__import__}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:213(get_payload)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/weakref.py:569(__init__)
+       44    0.000    0.000    0.000    0.000 {method 'popleft' of 'collections.deque' objects}
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/idna.py:145(encode)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:57(__iter__)
+        6    0.000    0.000    0.000    0.000 {method 'groups' of 're.Match' objects}
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:263(_remove_path_dot_segments)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:666(reset)
+       18    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/util.py:19(to_str)
+       10    0.000    0.000    0.000    0.000 {built-in method builtins.sorted}
+       24    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:935(_is_dunder)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:267(__exit__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:1170(_close_pool_connections)
+       55    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2280(__eq__)
+        1    0.000    0.000    0.045    0.045 /usr/lib/python3.10/ssl.py:1364(do_handshake)
+       24    0.000    0.000    0.000    0.000 /usr/lib/python3.10/threading.py:279(_is_owned)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1231(deepvalues)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:122(pushlines)
+       58    0.000    0.000    0.000    0.000 /usr/lib/python3.10/enum.py:801(value)
+       51    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/filter.py:437(includes_everything)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:1044(_new_conn)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:685(_init_length)
+       25    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:248(_qsize)
+       44    0.000    0.000    0.000    0.000 {method 'rpartition' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method builtins.locals}
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/contextlib.py:139(__exit__)
+        7    0.000    0.000    0.000    0.000 {built-in method _codecs.charmap_decode}
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:3424(_collect_type_vars)
+        2    0.000    0.000    0.001    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:446(get_connection_with_tls_context)
+       38    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:409(__subclasshook__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:82(__init__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:197(_new_message)
+       10    0.000    0.000    0.000    0.000 {method 'fullmatch' of 're.Pattern' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/html/parser.py:255(parse_html_declaration)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/_distutils_hack/__init__.py:101(find_spec)
+       25    0.000    0.000    0.000    0.000 {built-in method builtins.min}
+       10    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:404(<genexpr>)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:258(__init__)
+      3/2    0.000    0.000    0.001    0.001 <frozen importlib._bootstrap_external>:877(exec_module)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1029(_send_output)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:240(init_poolmanager)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:417(close)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:993(__instancecheck__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:864(resolve_proxies)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:184(close)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:968(send)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:70(close)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/request.py:191(body_to_chunks)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:542(merge_cookies)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:728(verify_mode)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:670(_compile_bytecode)
+        9    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:330(_idna_encode)
+        1    0.000    0.000    0.260    0.260 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:449(feed)
+        2    0.000    0.000    0.315    0.157 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:1085(_validate_conn)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1147(copy_with)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:750(merge_environment_settings)
+        9    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:84(_unpack_uint32)
+        1    0.000    0.000    0.001    0.001 /home/fopashka/SCHOOL/PROJECT/DS/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial.py:8(valid_url)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:335(putrequest)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:140(get_cookie_header)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:980(__init__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:256(get)
+       56    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:112(_noop)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:588(get_content_maintype)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:539(get_encoding_from_headers)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1154(__subclasscheck__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:204(__init__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:483(prepare_headers)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:546(request_url)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:930(quote_from_bytes)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/contextlib.py:279(helper)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:3296(_check_generic)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:564(module_from_spec)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/html/parser.py:95(reset)
+       20    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:357(<genexpr>)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:71(__init__)
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:741(_error_catcher)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:840(items)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:450(_init_decoder)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/hooks.py:15(default_hooks)
+        1    0.000    0.000    0.260    0.260 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:650(_feed)
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/contextlib.py:130(__enter__)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1758(__iter__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:437(<listcomp>)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:524(get_text)
+       11    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:140(_path_stat)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:229(_new_pool)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:34(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:1(<module>)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:76(__init__)
+       44    0.000    0.000    0.000    0.000 /usr/lib/python3.10/collections/__init__.py:579(__missing__)
+        1    0.000    0.000    0.001    0.001 /usr/lib/python3.10/netrc.py:1(<module>)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:276(connection_from_host)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/genericpath.py:16(exists)
+        8    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:1045(_validate_header_part)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:928(fix_flags)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:100(__new__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:125(release)
+        6    0.000    0.000    0.000    0.000 {method 'copy' of 'dict' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:535(urlunparse)
+       11    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.RLock' objects}
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:163(host)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1008(_output)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:494(_real_close)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:429(flush)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:450(read)
+        1    0.000    0.000    0.045    0.045 /usr/lib/python3.10/ssl.py:507(wrap_socket)
+       24    0.000    0.000    0.000    0.000 {method 'acquire' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/wait.py:82(_have_working_poll)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:334(__init__)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:769(is_redirect)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:954(close)
+       25    0.000    0.000    0.000    0.000 {method '__enter__' of '_thread.lock' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:256(_get_conn)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:566(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:510(_get_cached)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:546(urlunsplit)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:774(get_proxy)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:118(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:585(_classify_pyc)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:435(_mk_bitmap)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:736(verify_mode)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:320(close)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:358(update)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:641(release_conn)
+        2    0.000    0.000    0.000    0.000 {method 'poll' of 'select.poll' objects}
+        5    0.000    0.000    0.000    0.000 {built-in method _sre.compile}
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/request.py:2524(proxy_bypass_environment)
+        9    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:112(__init__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:799(mount)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:78(_check_methods)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:93(__getitem__)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:287(tell)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:188(clone)
+        8    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/retry.py:242(<genexpr>)
+       12    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:134(<genexpr>)
+       15    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:893(__enter__)
+       19    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:250(match)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:143(flush)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:210(_get_decoder)
+       44    0.000    0.000    0.000    0.000 {built-in method _sre.unicode_iscased}
+       15    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:897(__exit__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1431(find_spec)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1092(closed)
+       17    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:161(__len__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:514(_parse_content_type_header)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:107(get_redirect_target)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:683(_proto_hook)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/weakref.py:586(__call__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1531(_get_spec)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:251(_put)
+       29    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:680(<genexpr>)
+        6    0.000    0.000    0.000    0.000 {built-in method builtins.max}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:781(get_adapter)
+       12    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:254(_get)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/wait.py:57(poll_wait_for_socket)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:419(_splitnetloc)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:294(handle_decl)
+       14    0.000    0.000    0.000    0.000 {method 'find' of 'bytearray' objects}
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:404(parent)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:346(_get_timeout)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:383(_check_close)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:477(_get_iscased)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:294(_put_conn)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/codecs.py:94(__new__)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:266(handle_entityref)
+       31    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.lock' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:794(close)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:356(_escape)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:636(unquote_unreserved)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:132(__init__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:536(close)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:169(__enter__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:1228(send)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:504(detach)
+        7    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1356(_path_importer_cache)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:619(isstring)
+        1    0.000    0.000    0.045    0.045 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/ssl_.py:508(_ssl_wrap_socket_impl)
+        6    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:391(cached)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/shlex.py:19(shlex)
+       21    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:130(_validate_timeout)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1739(clear_expired_cookies)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:862(__init__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:357(__init__)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/_internal_utils.py:25(to_native_string)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/idna.py:298(getregentry)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:859(quote)
+        2    0.000    0.000    0.000    0.000 {method 'close' of '_io.BufferedReader' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:805(<listcomp>)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:76(copy)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_collections.py:100(__setitem__)
+       10    0.000    0.000    0.000    0.000 {method 'seek' of '_io.StringIO' objects}
+        5    0.000    0.000    0.000    0.000 {method 'extend' of 'collections.deque' objects}
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1143(<genexpr>)
+       11    0.000    0.000    0.000    0.000 {method 'upper' of 'str' objects}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:456(_generate_overlap_table)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1902(get_origin)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:433(_uniq)
+        5    0.000    0.000    0.000    0.000 {function SocketIO.close at 0x7f532d7cc820}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:610(prepare_cookies)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:957(pop)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/DS_Bootcamp.Day03.ID_886513-1/src/ex04/./financial.py:21(<listcomp>)
+        7    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:547(<listcomp>)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:85(path_url)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:799(iter_content)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:1455(debug)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/retry.py:387(is_retry)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:488(_decref_socketios)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:618(_validate_timestamp_pyc)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:534(<listcomp>)
+        2    0.000    0.000    0.000    0.000 {method 'format' of 'str' objects}
+        1    0.000    0.000    0.045    0.045 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/ssl_.py:410(ssl_wrap_socket)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/ssl_.py:484(is_ipaddress)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:106(_encode_params)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/parser.py:17(__init__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:412(_close_conn)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:267(clear)
+       14    0.000    0.000    0.000    0.000 {built-in method time.time}
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:324(<listcomp>)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1302(_cookie_attrs)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:245(__init__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:494(prepare_body)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:202(start_connect)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:447(_simple)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:660(requote_uri)
+       23    0.000    0.000    0.000    0.000 {method 'pop' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:382(copy)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:296(_class_escape)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/poolmanager.py:374(_merge_pool_kwargs)
+      3/2    0.000    0.000    0.001    0.000 {built-in method builtins.exec}
+        1    0.000    0.000    0.000    0.000 {method 'getpeername' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:1018(get_auth_from_url)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:947(__init__)
+        5    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:126(resolve_default_timeout)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:3411(_is_unpacked_typevartuple)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:826(get_environ_proxies)
+        1    0.000    0.000    0.000    0.000 {method 'register' of 'select.poll' objects}
+        3    0.000    0.000    0.000    0.000 {method 'pop' of 'collections.OrderedDict' objects}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:542(_check_name_wrapper)
+        1    0.000    0.000    0.000    0.000 {method 'setsockopt' of '_socket.socket' objects}
+       21    0.000    0.000    0.000    0.000 {built-in method _imp.acquire_lock}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:81(__init__)
+        1    0.000    0.000    0.000    0.000 {method 'getsockopt' of '_socket.socket' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:252(put)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/collections/__init__.py:565(__init__)
+        5    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:836(keys)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/url.py:349(_encode_target)
+       10    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:82(groups)
+        5    0.000    0.000    0.000    0.000 {method 'count' of 'bytes' objects}
+        1    0.000    0.000    0.000    0.000 {method '_set_alpn_protocols' of '_ssl._SSLContext' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/response.py:9(is_fp_closed)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_compile.py:516(_get_charset_prefix)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1267(endheaders)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/_virtualenv.py:52(find_spec)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/html/parser.py:86(__init__)
+        3    0.000    0.000    0.000    0.000 {method 'remove' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:302(rebuild_proxies)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:48(_new_module)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:746(find_spec)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/retry.py:379(_is_method_retryable)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:404(retries)
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:211(<genexpr>)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:210(_pop_message)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:198(cb)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:304(cert_verify)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:451(items)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:44(_debug)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:1034(check_header_validity)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:303(set_payload)
+       26    0.000    0.000    0.000    0.000 {method 'isascii' of 'str' objects}
+        1    0.000    0.000    0.973    0.973 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:724(<listcomp>)
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:110(__init__)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/message.py:181(is_multipart)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:140(__init__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:396(build_connection_pool_key_attributes)
+        5    0.000    0.000    0.000    0.000 {method 'truncate' of '_io.StringIO' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:33(getregentry)
+       21    0.000    0.000    0.000    0.000 {built-in method _imp.release_lock}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1089(path_stats)
+       13    0.000    0.000    0.000    0.000 {method 'values' of 'collections.OrderedDict' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:807(_fp_read)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/wait.py:95(wait_for_socket)
+        1    0.000    0.000    0.260    0.260 /usr/lib/python3.10/html/parser.py:103(feed)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/hooks.py:16(<dictcomp>)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:333(rebuild_method)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:428(copy)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:245(read_timeout)
+        4    0.000    0.000    0.000    0.000 {built-in method builtins.issubclass}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:499(_flush_decoder)
+        2    0.000    0.000    0.000    0.000 {method 'cast' of 'memoryview' objects}
+      3/2    0.000    0.000    0.001    0.000 <frozen importlib._bootstrap>:233(_call_with_frames_removed)
+       11    0.000    0.000    0.000    0.000 {method 'release' of '_thread.RLock' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:514(family)
+        1    0.000    0.000    0.000    0.000 {built-in method fromkeys}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:150(_path_is_mode_type)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:165(__init__)
+        8    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:440(isclosed)
+        2    0.000    0.000    0.000    0.000 {built-in method _imp.is_builtin}
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:165(_should_collect_from_parameters)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:180(_path_isabs)
+       13    0.000    0.000    0.000    0.000 {built-in method posix.fspath}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1214(_validate_method)
+        9    0.000    0.000    0.000    0.000 {method 'extend' of 'list' objects}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1040(__init__)
+        7    0.000    0.000    0.000    0.000 {built-in method _thread.allocate_lock}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:826(find_spec)
+       29    0.000    0.000    0.000    0.000 {built-in method _sre.unicode_tolower}
+       16    0.000    0.000    0.000    0.000 {method 'isalnum' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:637(__instancecheck__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:588(prepare_auth)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/connection.py:15(is_connection_dropped)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/_request_methods.py:51(__init__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:498(close)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:611(__subclasscheck__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:159(_path_isfile)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/ssl_.py:186(resolve_cert_reqs)
+        4    0.000    0.000    0.000    0.000 {built-in method sys._getframe}
+       12    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:117(info)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:172(from_float)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:685(unquote)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:282(rebuild_auth)
+        6    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:743(set_environ)
+        6    0.000    0.000    0.000    0.000 {method 'rfind' of 'str' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:952(urlencode)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:207(register_hook)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:1710(getEffectiveLevel)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/posixpath.py:41(_get_sep)
+        1    0.000    0.000    0.000    0.000 {built-in method zlib.decompressobj}
+        6    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:1022(<genexpr>)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1295(_cookies_for_request)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:499(_encode_hostname)
+        3    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:84(<listcomp>)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:393(prepare_method)
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:344(<genexpr>)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:296(is_connected)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:173(__exit__)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1223(_validate_path)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:262(__subclasshook__)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/typing.py:137(_type_convert)
+        9    0.000    0.000    0.000    0.000 {built-in method from_bytes}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:306(proxy_is_forwarding)
+        5    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/timeout.py:227(connect_timeout)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/request.py:136(set_file_position)
+        3    0.000    0.000    0.000    0.000 /usr/lib/python3.10/inspect.py:191(isclass)
+        2    0.000    0.000    0.000    0.000 {method 'rstrip' of 'bytes' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/hooks.py:22(dispatch_hook)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:200(__new__)
+        1    0.000    0.000    0.000    0.000 {method 'flush' of 'zlib.Decompress' objects}
+        6    0.000    0.000    0.000    0.000 {built-in method _thread.get_ident}
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:179(port)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:454(__exit__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:1026(close)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:891(default_user_agent)
+        1    0.000    0.000    0.000    0.000 {built-in method _codecs.charmap_build}
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:292(is_closed)
+        2    0.000    0.000    0.000    0.000 {method 'sort' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:630(prepare_hooks)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/response.py:79(<listcomp>)
+        1    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:1053(_handle_fromlist)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:1124(supports_chunked_reads)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/_htmlparser.py:377(prepare_markup)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/email/feedparser.py:125(__iter__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/wait.py:74(do_poll)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1210(_encode_request)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:440(_copy_cookie_jar)
+        2    0.000    0.000    0.000    0.000 {method 'update' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:712(<setcomp>)
+        2    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:427(_checknetloc)
+        5    0.000    0.000    0.000    0.000 {method 'items' of 'collections.OrderedDict' objects}
+        6    0.000    0.000    0.000    0.000 {method '__exit__' of '_thread.RLock' objects}
+        3    0.000    0.000    0.000    0.000 {built-in method _imp.is_frozen}
+        2    0.000    0.000    0.000    0.000 {method 'insert' of 'list' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/io.py:60(__getattr__)
+        4    0.000    0.000    0.000    0.000 /usr/lib/python3.10/sre_parse.py:169(__setitem__)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:1145(_normalize_host)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:160(username)
+        2    0.000    0.000    0.000    0.000 {method 'clear' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 {method 'flush' of '_io.BufferedReader' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:197(_userinfo)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_markupbase.py:32(reset)
+        4    0.000    0.000    0.000    0.000 {method '__exit__' of 'memoryview' objects}
+        4    0.000    0.000    0.000    0.000 {method 'values' of 'dict' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/connection.py:103(allowed_gai_family)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:553(_allow_reckless_class_checks)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:1231(_validate_host)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/response.py:91(is_response_to_head)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:566(__subclasshook__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/structures.py:60(__len__)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:219(_acquireLock)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/queue.py:245(_init)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/socket.py:520(type)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/typing_extensions.py:541(_caller)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/_internal_utils.py:38(unicode_is_ascii)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:91(merge_hooks)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/netrc.py:22(netrc)
+        2    0.000    0.000    0.000    0.000 {method 'write' of '_io.BytesIO' objects}
+        1    0.000    0.000    0.000    0.000 {method 'extend' of 'bytearray' objects}
+        2    0.000    0.000    0.000    0.000 {built-in method time.monotonic}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/html/parser.py:112(close)
+        5    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:71(_relax_case)
+        3    0.000    0.000    0.000    0.000 {built-in method sys.audit}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/re.py:197(search)
+        2    0.000    0.000    0.000    0.000 {method 'translate' of 'bytearray' objects}
+        4    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/response.py:249(__len__)
+        3    0.000    0.000    0.000    0.000 {built-in method _imp._fix_co_filename}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/netrc.py:10(NetrcParseError)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/collections/__init__.py:640(update)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:765(_initialize_xml_detector)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.setattr}
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap>:412(has_location)
+        2    0.000    0.000    0.000    0.000 {built-in method select.poll}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:182(host)
+        3    0.000    0.000    0.000    0.000 {method 'gettimeout' of '_socket.socket' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connectionpool.py:337(_validate_conn)
+        1    0.000    0.000    0.000    0.000 {method 'get' of 'mappingproxy' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:572(prepare_content_length)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/connection.py:313(proxy_is_tunneling)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:228(_releaseLock)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/client.py:884(_get_hostport)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:791(_root_tag_encountered)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/urllib3/util/proxy.py:11(connection_requires_http_tunnel)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/urllib/parse.py:344(geturl)
+        2    0.000    0.000    0.000    0.000 {function HTTPResponse.flush at 0x7f532d0aff40}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:9(Codec)
+        1    0.000    0.000    0.000    0.000 {method 'disable' of '_lsprof.Profiler' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:87(get_new_headers)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/adapters.py:578(add_headers)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/ssl.py:1142(_check_connected)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:1065(get_filename)
+        1    0.000    0.000    0.000    0.000 {method 'reverse' of 'list' objects}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/__init__.py:311(deprecated_argument)
+        2    0.000    0.000    0.000    0.000 {method 'update' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/logging/__init__.py:1307(disable)
+        2    0.000    0.000    0.000    0.000 {method 'append' of 'collections.deque' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:274(initialize_soup)
+        1    0.000    0.000    0.000    0.000 {method 'getvalue' of '_io.BytesIO' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/element.py:2231(__setitem__)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/bs4/builder/__init__.py:282(reset)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/http/cookiejar.py:1274(set_policy)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/_collections_abc.py:865(__len__)
+        3    0.000    0.000    0.000    0.000 <frozen importlib._bootstrap_external>:874(create_module)
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/utils.py:581(iter_slices)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:17(IncrementalEncoder)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.all}
+        1    0.000    0.000    0.000    0.000 {built-in method atexit.register}
+        1    0.000    0.000    0.000    0.000 {method 'append' of 'bytearray' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/sessions.py:451(__enter__)
+        1    0.000    0.000    0.000    0.000 {built-in method _socket.getdefaulttimeout}
+        2    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/_distutils_hack/__init__.py:108(<lambda>)
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:21(IncrementalDecoder)
+        1    0.000    0.000    0.000    0.000 {method 'pop' of 'set' objects}
+        1    0.000    0.000    0.000    0.000 {method 'fileno' of '_socket.socket' objects}
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/cookies.py:435(get_policy)
+        1    0.000    0.000    0.000    0.000 /home/fopashka/SCHOOL/PROJECT/DS/day03/ex00/joanegla/lib/python3.10/site-packages/requests/models.py:216(<genexpr>)
+        1    0.000    0.000    0.000    0.000 {function socket.detach at 0x7f532d7bfd90}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:25(StreamWriter)
+        1    0.000    0.000    0.000    0.000 {method 'copy' of 'collections.OrderedDict' objects}
+        1    0.000    0.000    0.000    0.000 /usr/lib/python3.10/encodings/cp1252.py:28(StreamReader)
+        1    0.000    0.000    0.000    0.000 {built-in method builtins.callable}
+
+
