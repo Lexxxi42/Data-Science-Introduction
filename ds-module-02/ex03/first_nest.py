@@ -1,5 +1,6 @@
 import sys, os
 
+# вариант с вложенным классом Analytics и флагом наличия заголовка
 class Research:
     def __init__(self, file_path):
         self.file_path = file_path

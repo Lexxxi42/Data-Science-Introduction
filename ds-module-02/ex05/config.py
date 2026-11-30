@@ -1,3 +1,4 @@
+# настройки отчёта: файл, число шагов прогноза и шаблон текста
 data_file = "data.csv"
 output_file = "report"
 num_of_steps = 3

@@ -30,6 +30,7 @@ def database():
     ]
     return clients, participants, recipients
 
+# множества убирают повторяющиеся адреса
 def make_set(clients, participants, recipients):
     set_clients = set(clients)
     set_participants = set(participants)

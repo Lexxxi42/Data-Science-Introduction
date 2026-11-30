@@ -9,6 +9,7 @@ def main():
         email = sys.argv[1]
         email_found = False
 
+        # ищем адрес в таблице и здороваемся по имени из него
         for line in file:
             if email in line:
                 email_found = True

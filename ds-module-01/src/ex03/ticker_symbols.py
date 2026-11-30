@@ -15,9 +15,11 @@ def database():
         'TSLA': 724.88,
         'NOK': 3.37
     }
+    # обратный справочник: тикер -> компания
     REVERSE_COMPANIES = {ticket: company for (company, ticket) in COMPANIES.items()}
     return COMPANIES, STOCKS, REVERSE_COMPANIES
 
+# тикер из аргумента -> название компании и цена
 def unhide(COMPANIES, STOCKS, REVERSE_COMPANIES):
     if len(sys.argv) != 2:
         return

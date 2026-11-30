@@ -1,8 +1,10 @@
+# читаем csv целиком в список строк
 def openfile():
     with open('ds.csv', 'r') as file:
         lines = file.readlines()
     return lines
 
+# меняем разделитель на табуляцию, не разбивая поля в кавычках
 def replace(lines):
     with open('ds.tsv', 'w') as newfile:
         for line in lines:

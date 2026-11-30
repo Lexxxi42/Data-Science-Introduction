@@ -24,6 +24,7 @@ def database():
     return dictionary
 
 def unhide(dictionary):
+    # по числу по убыванию, при равенстве — по названию
     dictionary = dict(sorted(dictionary.items(), key = lambda item: (-int(item[1]), item[0])))
     for key in dictionary:
         print(key)

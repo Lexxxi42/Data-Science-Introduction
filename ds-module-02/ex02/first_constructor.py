@@ -1,5 +1,6 @@
 import sys, os
 
+# проверка файла и формата данных о подбрасывании монеты
 class Research:
     def __init__(self, file_path):
         self.file_path = file_path

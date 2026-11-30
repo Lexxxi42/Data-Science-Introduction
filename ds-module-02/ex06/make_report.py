@@ -2,6 +2,7 @@ from analytics import Research
 from config import *
 logging.basicConfig(level=logging.DEBUG, filename="analytics.log", filemode="a", format="%(asctime)s %(levelname)s %(message)s" )
 
+# то же, что в ex05, но каждый шаг пишется в analytics.log
 def main():
     Analytics = None
     try:

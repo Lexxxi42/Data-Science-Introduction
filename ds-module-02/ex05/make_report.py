@@ -1,6 +1,7 @@
 from analytics import Research
 from config import *
 
+# считаем орлов и решки, строим прогноз и сохраняем отчёт
 def main():
     try:
         research = Research(data_file)

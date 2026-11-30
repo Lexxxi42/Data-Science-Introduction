@@ -1,6 +1,7 @@
 import sys
 
 def caesar(text, shift): 
+    # алфавит, по которому двигаем буквы
     dictionary = "abcdefghijklmnopqrstuvwxyz"
     res = ""
     for i in text:
@@ -38,6 +39,7 @@ def main():
     if sys.argv[1] not in ["decode", "encode"]:
         print("Неверные настройки. Введите decode или encode")
         return
+    # для дешифровки сдвигаем в обратную сторону
     if sys.argv[1] == "decode":
         shift = -shift
 

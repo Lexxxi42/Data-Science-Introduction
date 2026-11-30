@@ -1,5 +1,6 @@
 import sys
 
+# справочники: компания -> тикер и тикер -> цена
 def database():
     COMPANIES = {
         'Apple': 'AAPL',
@@ -17,6 +18,7 @@ def database():
     }
     return COMPANIES, STOCKS
 
+# название компании из аргумента -> тикер -> цена
 def unhide(COMPANIES, STOCKS):
     if len(sys.argv) != 2:
         return

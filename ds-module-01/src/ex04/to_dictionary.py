@@ -24,6 +24,7 @@ def database():
     return list_of_tuples
 
 def main(list_of_tuples):
+    # список кортежей (страна, число) превращаем в словарь
     dictionary = dict(list_of_tuples)
     for value, key in dictionary.items():
         print(f'\'{key}\' : \'{value}\'')

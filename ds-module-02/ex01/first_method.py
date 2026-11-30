@@ -1,4 +1,5 @@
 class Research:
+    # читает файл и возвращает его содержимое
     def file_reader(self):
         with open ("data.csv", "r") as file:
             return file.read()

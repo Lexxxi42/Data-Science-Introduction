@@ -24,6 +24,7 @@ def unhide(COMPANIES, STOCKS, REVERSE_COMPANIES):
 
     input = sys.argv[1]
     
+    # разбираем аргумент по запятым, внутри — по пробелам
     part = [key.split() for key in input.split(',')]
     if any(not key for key in part):
         return

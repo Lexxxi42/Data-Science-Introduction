@@ -12,6 +12,7 @@ def main():
             if not email:
                 continue
             
+            # из адреса name.surname@domain берём имя и фамилию
             fio = email.split('@')[0].title().split('.')
 
             name = fio[0]
