@@ -20,23 +20,6 @@ describing what the project is about and what happens inside.
 | [`ds-module-09`](ds-module-09/) | Advanced machine learning | scikit-learn | done |
 | [`ds-module-team00`](ds-module-team00/) | MovieLens analytics, team project | Python, OOP, pytest | done |
 
-## Layout
-
-Two layouts coexist, they follow the order in which the modules were written:
-
-- **`src/`** — modules 00, 01, 03, 05, 06, 07, 08, 09 and the team project. Code and
-  data sit next to each other: `src/exNN/` holds the exercises, `src/data/` holds
-  the datasets. In `ds-module-08` and `ds-module-09` some datasets lie directly in
-  `src/`.
-- **`exNN/` directly under the module folder** — modules 02 and 04.
-
-## Datasets
-
-The data files (`csv`, `json`, `log`, `sqlite`) are tracked on purpose: the
-notebooks depend on them and the projects should be reproducible after a clone.
-Generated artefacts — `__pycache__`, `.ipynb_checkpoints`, virtual environments —
-are excluded by the root `.gitignore`.
-
 ## Stack
 
 Python, Jupyter, pandas, NumPy, scikit-learn, matplotlib, seaborn, plotly, SQL
